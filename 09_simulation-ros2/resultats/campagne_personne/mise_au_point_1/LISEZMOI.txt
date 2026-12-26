@@ -1,0 +1,5 @@
+Mise au point 1 (1 passage par distance), pas comptee dans la serie.
+Notation corrigee apres ce passage : "la personne est la" est maintenant compte dans
+l'axe du couloir, bande figee a l'entree. Avant, la bande tournait avec le robot et la
+personne immobile "sortait" quand le robot pivotait (resultats_premiere_notation.csv).
+Les criteres d'ESSAIS.md ne changent pas. Biais d'entree de 0,08 m corrige aussi.

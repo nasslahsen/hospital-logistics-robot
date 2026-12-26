@@ -1,0 +1,45 @@
+--- Choix (grille f_n 1.00 a 8.00 Hz, zeta 0.10 a 1.00) ---
+Critere : pic d'acceleration minimal sur la marche nominale, avec debattement <= 10 mm sur 10 mm,
+          fleche statique <= 20 mm (f_n >= 3.52 Hz), amplification <= 2.0
+Sans ces deux dernieres contraintes, l'optimum serait au coin le plus souple de la grille (1.00 Hz, zeta 0.10)
+Amplification a la resonance pour zeta retenu : 1.99
+Retenu : f_n = 3.75 Hz, zeta = 0.30 -> k = 5552 N/m, c = 141.4 N.s/m (m_s = 10 kg)
+Fleche statique sans precharge : 17.7 mm
+
+--- Essai 1 : marche 5 mm a 1.0 m/s ---
+Longueur de montee l = 26.9 mm, duree 26.9 ms
+Bac fixe     : pic 34.03 m/s^2 (analytique 34.03 m/s^2, ecart 0.00 %)
+Bac suspendu : pic 4.902 m/s^2, debattement max 4.01 mm ; attenuation x7
+Joint de carrelage de 5 mm : la roue de 150 mm ne descend que de 0.042 mm
+
+--- Essai 2 : hauteur de marche et vitesse (f_n = 3.75 Hz, zeta = 0.30) ---
+  h [mm]  v [m/s]  pic fixe [m/s^2]  pic suspendu [m/s^2]  debattement [mm]
+       2      0.3              3.00                 1.007              1.21
+       2      1.0             33.34                 2.914              1.75
+       5      0.3              3.06                 1.625              2.24
+       5      1.0             34.03                 4.902              4.01
+      10      0.3              3.17                 2.463              3.66
+      10      1.0             35.25                 7.360              7.29
+Influence de zeta (f_n = 3.75 Hz, marche nominale) :
+  zeta = 0.10 : pic 3.038 m/s^2, debattement 4.46 mm
+  zeta = 0.30 : pic 4.902 m/s^2, debattement 4.01 mm
+  zeta = 0.70 : pic 8.399 m/s^2, debattement 3.33 mm
+  zeta = 1.00 : pic 10.575 m/s^2, debattement 2.95 mm
+
+--- Verification : transmissibilite en regime harmonique ---
+  f [Hz]:    0.50   1.00   1.50   2.00   3.00   4.00   6.00   8.00  12.00
+  simule:   1.019  1.075  1.178  1.340  1.850  1.815  0.757  0.431  0.230
+  theor.:   1.018  1.074  1.177  1.339  1.849  1.814  0.757  0.430  0.229
+Ecart relatif max : 7.45e-04
+Frequence de coupure (T = 1) : 5.30 Hz
+
+--- Essai 3 : marche de 20 mm a 1.0 m/s ---
+Pic fixe 38.0 m/s^2, pic suspendu 11.20 m/s^2, debattement 12.8 mm > course 10 mm : butee atteinte
+
+--- Essai 4 : masse du bac (k = 5552 N/m, c = 141.4 N.s/m), marche 5 mm a 1.0 m/s ---
+  m [kg]  f_n [Hz]  zeta  fleche [mm]  pic [m/s^2]  debattement [mm]
+       2      8.39  0.67          3.5        15.75              2.23
+       5      5.30  0.42          8.8         8.59              3.35
+      10      3.75  0.30         17.7         4.90              4.01
+      15      3.06  0.24         26.5         3.43              4.29
+      20      2.65  0.21         35.3         2.64              4.45

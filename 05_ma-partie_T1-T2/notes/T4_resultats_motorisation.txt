@@ -1,0 +1,57 @@
+--- Masse equivalente ---
+m = 130 kg ; inertie ramenee par roue 0.0326 kg.m^2 ; m_eq = 141.6 kg (+8.9 %)
+
+--- Essai 1 : cas de fonctionnement (pleine charge, m = 130 kg, C_rr = 0.030) ---
+Vitesse a 1 m/s : roue 13.33 rad/s (127.3 tr/min), moteur 4584 tr/min
+  cas                     F_roul  F_pente  F_acc  F_tot [N]  C_roue [N.m]  C_mot [mN.m]  P_roue [W]
+  couloir, 1 m/s            38.3      0.0    0.0       38.3          1.43            49        19.1
+  acceleration a plat       38.3      0.0   42.5       80.7          3.03           104        40.4
+  rampe, 1 m/s              38.2     63.7    0.0      101.9          3.82           131        50.9
+  demarrage en rampe        38.2     63.7   42.5      144.4          5.41           186        72.2
+Couple continu (rampe a 1 m/s) : 131 mN.m = 98 % du nominal moteur (134 mN.m)
+Couple de pointe (demarrage en rampe) : 186 mN.m = 1.39 x nominal, 11 % du couple de demarrage
+Courant : continu 3.24 A, pointe 4.6 A (nominal 3.29 A)
+Vitesse possible a 24 V sous le couple de pointe : 4422 tr/min (besoin 4584) ; reserve -4 %
+Vitesse possible a 24 V en montee etablie : 4769 tr/min ; reserve 4 %
+Profil en S : couple de pointe jusqu'a 0.91 m/s, soit 4171 tr/min ; reserve minimale en fin de profil 112 tr/min
+Couple max sous lequel 1 m/s reste atteignable a 24 V : 160 mN.m
+Reducteur : sortie 5.41 N.m en pointe (intermittent 11.3, continu 7.5), entree 4584 tr/min (max 8000)
+Puissance mecanique par roue : continue 50.9 W, pointe 72.2 W ; electrique de pointe approx. 105 W
+Codeur : 1024 CPT x 4 x 36 = 147456 impulsions par tour de roue, soit 3.2 micrometres a la roue
+Rapport admissible : 35.2 <= i <= 37.8 (retenu 36)
+
+--- Essai 2 : couple moteur de pointe (demarrage en rampe) selon C_rr et la pente [mN.m] ---
+  C_rr \ pente          5 %        8 %       10 %
+         0.015          161        210        242
+         0.030          186        234        267
+         0.060          235        283        316
+Couple continu en rampe a 1 m/s :    131   180   212 mN.m (nominal 134)
+Pente maximale tenue en continu a 1 m/s : 5.2 %
+C_rr 0,06, rampe 5 % a 1 m/s : 180 mN.m continu (134 % du nominal, 4.73 A) ; pente tenue en continu 2.2 %
+Duree de montee admise (bobinage froid) : 35 s au rapport des couples (134 %), 29 s au rapport des courants (144 %)
+
+--- Essai 3 : frein Kendrion INTORQ BFK551-05 (4.0 N.m par roue) ---
+Couple de maintien en rampe 5 % a pleine charge : 2.39 N.m par roue ; coefficient de securite 1.67
+Un seul frein sur deux : 4.00 N.m disponibles pour 4.78 N.m necessaires
+Pente maximale tenue par les deux freins : 8.4 %
+Deceleration au frein seul : 1.02 m/s^2 a plat, 0.57 m/s^2 en descente de rampe
+
+--- Essai 4 : verifications complementaires ---
+Tension minimale aux bornes : 23.5 V (demarrage avec profil en S) ; montee etablie a 21 V : 0.89 m/s, a 20 V : 0.84 m/s
+Rendement 0.75 : couple en rampe 142 mN.m (106 % du nominal)
+Couple efficace sur la mission a plat (63 s) : 56 mN.m (42 % du nominal) ; rampe admissible en plus : 451 m
+Adherence (roues motrices a 50 % du poids) : mu >= 0.23 en traction (demarrage en rampe), 0.17 au freinage
+Basculement : 4.8 m/s^2 au freinage en descente, 4.9 en virage, 3.6 en diagonale (cas le plus defavorable)
+Frein : 47 J par frein et par arret d'urgence (QE = 1800 J, marge x39) ; vitesse de roue 127 tr/min (M_K donne a 100 tr/min)
+Frein : fermeture t1 = 27 ms (comprise dans les 80 ms commande + frein de distance_arret.m) ; 80 arrets/h admissibles a QE
+
+--- Verification : demarrage en rampe simule ---
+Acceleration obtenue 0.3000 m/s^2 pour 0.30 visee (ecart 9.4e-15)
+--- Module de roue ---
+Couple de sortie a 5.0 A : 5.89 N.m (GP 42 C : 11.3 N.m) ; avec choc : 11.8 N.m (T_Kmax 25)
+Clavette sur 12 mm : 50 MPa, 99 MPa avec choc
+Clavette sur 15 mm : 31 MPa, 62 MPa avec choc
+Roulement exterieur : 618 N, L10 = 4.17e+09 tours (C = 9950 N)
+C_rr 0,06 en rampe : acceleration possible 0.06 m/s^2
+Rendement 75 %, sol lisse, en rampe : acceleration possible 0.25 m/s^2 ; pointe demandee 5.24 A
+Test des freins : 3.6 N.m a la roue, 3.57 A au moteur (rendement 75 %)

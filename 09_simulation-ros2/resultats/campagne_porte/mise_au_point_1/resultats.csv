@@ -1,0 +1,2 @@
+essai,arrivee_nav,ecart_arrivee_m,erreur_pose_x_m,erreur_pose_y_m,erreur_cap_deg,erreur_pose_max_m,portee_m,marge_battant_m,marge_montants_m,duree_s,angle_final_deg,reussi,retour_nav,marge_retour_m
+1,True,0.1112,0.0618,-0.0001,-0.143,0.0619,0.8767,0.1091,0.2282,39.928,85.0,True,False,0.0602

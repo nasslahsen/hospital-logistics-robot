@@ -1,0 +1,7 @@
+.wrangler
+wrangler.jsonc
+.assetsignore
+.nojekyll
+node_modules
+src
+*.py

@@ -1,0 +1,4 @@
+Mise au point 1 (1 repetition), pas comptee dans la serie.
+Porte ouverte et passee. Retour manque : le but du demi-tour (40,2 ; 3,9) faisait tourner
+le robot contre le battant ouvert (marge 0,06 m), et la zone d'arret l'a garde immobile.
+Le retour passe maintenant par le but du laboratoire, comme la mission.

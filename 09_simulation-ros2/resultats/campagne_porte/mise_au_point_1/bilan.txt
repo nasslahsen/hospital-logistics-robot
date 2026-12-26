@@ -1,0 +1,12 @@
+Serie porte : 1 reussis sur 1
+ecart_arrivee_m : moyenne 0.111, ecart type 0.000, min 0.111, max 0.111 (1 valeurs)
+erreur_pose_x_m : moyenne 0.062, ecart type 0.000, min 0.062, max 0.062 (1 valeurs)
+erreur_pose_y_m : moyenne -0.000, ecart type 0.000, min -0.000, max -0.000 (1 valeurs)
+erreur_cap_deg : moyenne -0.143, ecart type 0.000, min -0.143, max -0.143 (1 valeurs)
+erreur_pose_max_m : moyenne 0.062, ecart type 0.000, min 0.062, max 0.062 (1 valeurs)
+portee_m : moyenne 0.877, ecart type 0.000, min 0.877, max 0.877 (1 valeurs)
+marge_battant_m : moyenne 0.109, ecart type 0.000, min 0.109, max 0.109 (1 valeurs)
+marge_montants_m : moyenne 0.228, ecart type 0.000, min 0.228, max 0.228 (1 valeurs)
+duree_s : moyenne 39.928, ecart type 0.000, min 39.928, max 39.928 (1 valeurs)
+angle_final_deg : moyenne 85.000, ecart type 0.000, min 85.000, max 85.000 (1 valeurs)
+marge_retour_m : moyenne 0.060, ecart type 0.000, min 0.060, max 0.060 (1 valeurs)

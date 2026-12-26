@@ -1,0 +1,32 @@
+--- Essai 1 : distance d'arret (t_r = 150 ms : lidar 70 + commande et frein 80) ---
+  v [m/s]  a plat [m]  descente [m]  champ de protection [m]
+     0.3        0.09          0.14                  0.24
+     1.0        0.68          1.15                  1.25
+Champ de ralentissement (1 -> 0,3 m/s en profil en S, 2.93 s et 1.91 m, puis protection) : 2.29 m (1.90 m sans le jerk)
+Portee du champ de protection nanoScan3 : 3.0 m ; marge a 1 m/s : 1.75 m
+Duree d'arret : 2.16 s a 1 m/s, 0.75 s a 0,3 m/s (descente)
+Vitesse maximale compatible avec la portee de 3 m : 1.63 m/s
+
+--- Essai 2 : champ de protection a 1 m/s [m] ---
+  t_r [s] \ a [m/s^2]     0.30    0.50    0.95
+      0.10                1.87    1.20    0.73
+      0.15                1.92    1.25    0.78
+      0.25                2.02    1.35    0.88
+      0.40                2.17    1.50    1.03
+Couple de frein -20 % : a = 0.42 m/s^2, champ de protection a 1 m/s 1.43 m
+
+--- Essai 3 : un seul frein ---
+Deceleration : 0.61 m/s^2 a plat, 0.159 m/s^2 en descente
+Distance d'arret en descente : 3.29 m a 1 m/s, 0.33 m a 0,3 m/s
+Distance d'arret a plat : 0.12 m a 0,3 m/s, champ de protection 0.22 m
+
+--- Essai 4 : course d'ecrasement du bumper (arret a plat) ---
+  v = 0.2 m/s : course necessaire 51 mm
+  v = 0.3 m/s : course necessaire 92 mm
+  v = 0.5 m/s : course necessaire 207 mm
+  v = 1.0 m/s : course necessaire 677 mm
+Course de 100 mm : bumper efficace seul jusqu'a 0.32 m/s
+  en descente de rampe : jusqu'a 0.25 m/s
+
+--- Verification ---
+Arret simule : 1.1540 m en 2.158 s ; formule 1.1539 m (ecart 1.0e-04 m)

@@ -1,0 +1,7 @@
+mission reussie
+duree (temps simule) 144.3 s
+echantillons 2886
+devant la porte : (40.00 ; 7.23), ecart 0.12 m
+sequence de la porte : 40.3 s, portee maxi utilisee 0.91 m sur 0.96 m
+pose estimee devant la porte (lidar + AMCL) - vraie : dx +0.076 m, dy -0.001 m, dcap -0.05 deg
+erreur max de la pose estimee pendant le passage : 0.076 m

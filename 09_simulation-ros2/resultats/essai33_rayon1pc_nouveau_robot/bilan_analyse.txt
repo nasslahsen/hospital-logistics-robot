@@ -1,0 +1,9 @@
+Essai essai33_rayon1pc_nouveau_robot : ROS 2 Jazzy + Gazebo Harmonic, Nav2 (A* Smac 2D, Regulated Pure Pursuit)
+Duree 144.2 s ; distance parcourue 30.06 m ; longueur du plan A* 30.47 m
+Ecart final au but 0.184 m
+Ecart au chemin planifie : RMS 0.199 m, max 0.614 m
+Vitesse max par zone : limite 0.30 -> 0.30 m/s, limite 0.40 -> 0.40 m/s
+Acceleration (moyenne 0,2 s) : longitudinale max 0.179, laterale max 0.163, norme max 0.202 m/s^2 ; duree au-dessus de 0.3 : 0.00 s
+Jerk longitudinal max (acceleration moyennee sur 0,2 s) : 1.12 m/s^3
+Marge minimale gabarit / obstacle : 0.271 m en (32.9 ; 18.1) m ; contact : non
+Distance minimale lue par les lidars : 0.14 m

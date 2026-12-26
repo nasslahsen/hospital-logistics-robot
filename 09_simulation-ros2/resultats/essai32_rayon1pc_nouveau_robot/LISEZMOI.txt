@@ -1,0 +1,5 @@
+Essai 32 : roue droite 1 % trop grande (erreur_rayon 0.01), nouveau robot. ECHOUE, non retenu comme mesure.
+Cause : au demarrage, la reponse du serveur du masque de vitesse s'est perdue (navigation.log :
+'failed to send response to /filter_mask_server/change_state (timeout)', puis 'Filter mask was not received').
+Sans filtre, le robot a roule a 1 m/s dans les zones a 0,3 et 0,4 m/s, puis s'est bloque a 0,40 m du but.
+lancer_mission.sh refuse maintenant de partir sans filtre. Meme essai refait : essai 33.

@@ -1,0 +1,7 @@
+*.pgm binary
+*.png binary
+*.mp4 binary
+*.pdf binary
+*.mat binary
+*.sh text eol=lf
+*.py text eol=lf

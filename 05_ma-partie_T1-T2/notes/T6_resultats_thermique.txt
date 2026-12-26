@@ -1,0 +1,23 @@
+--- Conteneur ---
+Interieur 40 x 30 x 25 cm (30 L), mousse PIR 40 mm, A moyenne 0.761 m^2, UA = 0.419 W/K
+Capacite thermique C = 11372 J/K (gel 2.0 kg, contenu 1.0 kg) ; constante de temps C/UA = 7.5 h
+Masse du conteneur equipe : 5.21 kg (coque 2.0, mousse 1.21, gel 2.0)
+
+--- Essai 1 : T_ext = 30 degC, 6 ouvertures, 45 min ---
+Temperature finale 6.02 degC (limite 8) ; marge 1.98 K
+Chaleur entree : parois 28.8 kJ, ouvertures 5.5 kJ (16 %)
+Flux moyen par les parois : 10.66 W
+
+--- Essai 2 : temperature apres 45 min [degC] ---
+  e [mm] \ T_ext       25      30      35      40
+      20            6.89    7.77    8.65    9.53
+      30            5.94    6.61    7.28    7.95
+      40            5.46    6.02    6.58    7.14
+      60            4.98    5.42    5.87    6.32
+Masse de gel minimale (e = 40 mm, 30 degC) : 0.86 kg
+
+--- Essai 3 : autonomie ---
+8 degC atteints apres 81 min a 30 degC (une ouverture toutes les 9,6 min)
+
+--- Verification ---
+Ecart max simulation / solution exacte : 2.9e-12 K

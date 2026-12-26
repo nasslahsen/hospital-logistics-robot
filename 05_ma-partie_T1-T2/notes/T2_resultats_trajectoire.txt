@@ -1,0 +1,42 @@
+--- Planification (grille 549 x 282, resolution 0.10 m) ---
+A*       : longueur 30.28 m, 9880 noeuds developpes, 0.27 s
+Dijkstra : longueur 30.28 m, 39904 noeuds developpes, 0.50 s
+Ecart de longueur A* / Dijkstra : 0.00e+00 m ; rapport des noeuds developpes : 4.04
+A* avec cout de degagement (d_conf = 1.0 m, lambda = 2) : longueur 31.23 m (+3.1 %), 10393 noeuds
+Marge minimale gabarit / obstacle le long du chemin : A* distance 0.100 m, A* degagement 0.400 m
+plannerAStarGrid (Navigation Toolbox) : longueur 30.16 m, ecart relatif 0.39 %
+Chemin lisse (fenetre 1.0 m) : longueur 30.54 m, ecart max au chemin A* 0.111 m, dans l'espace libre : oui, marge min 0.400 m
+
+--- Essai 1 : nominal (L = 0.45 m) ---
+Duree du trajet : 63.2 s (exigence E3 : 600 s) -> respectee
+Distance parcourue : 30.50 m ; ecart final au but : 0.009 m
+Ecart au chemin suivi : RMS 0.008 m, max 0.033 m
+Acceleration longitudinale max : 0.300 m/s^2 ; laterale max : 0.240 m/s^2 ; norme max : 0.300 m/s^2 (a_max = 0.30)
+Jerk max : longitudinal 0.500 m/s^3 ; lateral 0.500 m/s^3 (j_lim = 0.50) ; duree au-dessus de a_max : 0.00 s
+Vitesse de roue max : 13.85 rad/s (132.2 tr/min)
+Collision avec un obstacle reel : non
+Marge minimale entre le gabarit du robot et un obstacle : 0.328 m, en (33.1 ; 17.3) m
+Ecart max au chemin atteint en (33.1 ; 17.4) m
+
+--- Essai 2 : variation de L ---
+ L [m]   RMS [m]   max [m] duree [s] alat [m/s2] marge [m]  TV w [rad]
+  0.30     0.536     1.377      71.4      0.240    -0.400         7.6
+  0.45     0.008     0.033      63.2      0.240     0.328         4.8
+  0.60     0.030     0.159      62.3      0.240     0.307         4.7
+  1.00     0.045     0.156      61.1      0.240     0.271         3.2
+  1.50     0.079     0.234      60.3      0.240     0.232         2.2
+
+--- Essai 3a : ligne droite de 20 m, roue droite +1 % ---
+Rayon du virage parasite : 50.25 m ; cap final : 0.4000 rad (22.9 deg)
+Ecart lateral final : simule 3.967 m, analytique exact 3.967 m, approche e*s^2/(2b) 4.000 m
+Ecart max simule / analytique : 3.73e-13 m ; erreur de l'approximation : 0.8 %
+
+--- Essai 3b : trajet complet, commande sur odometrie seule ---
+    e [%] ecart fin [m] ecart max [m]      collision  s coll. [m]
+      0.1        0.792        0.792            oui        26.88
+      0.5        3.997        3.997            oui         9.29
+      1.0        8.048        8.048            oui         9.23
+     -1.0        7.582        7.582            oui         8.30
+
+--- Essai 3c : les deux roues +1 % (erreur d'echelle) ---
+Ecart fin 0.192 m, max 0.192 m sur 30.50 m ; collision : non ; marge min 0.300 m

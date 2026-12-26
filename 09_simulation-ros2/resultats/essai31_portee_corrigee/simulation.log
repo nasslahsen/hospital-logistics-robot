@@ -1,0 +1,30 @@
+[INFO] [launch]: All log files can be found below /home/oumayma/.ros/log/2026-12-23-12-32-31-107740-oumayma-2256
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [2266]
+[INFO] [robot_state_publisher-2]: process started with pid [2267]
+[INFO] [create-3]: process started with pid [2269]
+[INFO] [parameter_bridge-4]: process started with pid [2270]
+[create-3] [INFO] [1798029151.835361932] [ros_gz_sim]: Requesting list of world names.
+[robot_state_publisher-2] [INFO] [1798029151.857858431] [robot_state_publisher]: Robot initialized
+[parameter_bridge-4] [INFO] [1798029152.950158445] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029152.956582120] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029152.962908849] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029152.971974780] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029152.978183868] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029152.985781175] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan_avant (gz.msgs.LaserScan) -> /scan_avant (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029152.990096058] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan_arriere (gz.msgs.LaserScan) -> /scan_arriere (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029152.993616951] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/verite_terrain (gz.msgs.Odometry) -> /verite_terrain (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029152.996355694] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/bras/lacet (std_msgs/msg/Float64) -> /bras/lacet (gz.msgs.Double)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029152.999587383] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/bras/epaule (std_msgs/msg/Float64) -> /bras/epaule (gz.msgs.Double)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029153.001909329] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/bras/coude (std_msgs/msg/Float64) -> /bras/coude (gz.msgs.Double)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029153.004462375] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/bras/poignet (std_msgs/msg/Float64) -> /bras/poignet (gz.msgs.Double)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029153.006651455] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/porte/angle (std_msgs/msg/Float64) -> /porte/angle (gz.msgs.Double)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1798029153.009047982] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera_suivi/image (gz.msgs.Image) -> /camera_suivi/image (sensor_msgs/msg/Image)] (Lazy 0)
+[create-3] [INFO] [1798029156.249800922] [ros_gz_sim]: Waiting messages on topic [robot_description].
+[create-3] [INFO] [1798029156.264547430] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 2269]
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robot_logistique"]/link[@name="base_footprint"]/sensor[@name="lidar_arriere"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robot_logistique"]/link[@name="base_footprint"]/sensor[@name="lidar_avant"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;31m[Err] [JointFeatures.cc:177] [0m[1;31mVelocity control does not respect positional limits of [0m[1;31mjoints if these joints do not have an effort limit. Please, [0m[1;31mset min and max effort for joint [[0m[1;31mcharniere[0m[1;31m] to values about -1e6 and 1e6 (or higher if working with [0m[1;31mheavy links).[0m[1;31m[0m
+[parameter_bridge-4] [INFO] [1798029221.186749991] [ros_gz_bridge]: Passing message from ROS std_msgs/msg/Float64 to Gazebo gz.msgs.Double (showing msg only once per type)
+[parameter_bridge-4] [INFO] [1798029221.272976266] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)

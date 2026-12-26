@@ -1,0 +1,3 @@
+mission reussie
+duree (temps simule) 77.1 s
+echantillons 1541
