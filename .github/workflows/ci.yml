@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Saved results, arm geometry and file syntax
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install numpy pillow pytest
+      # The simulation itself needs ROS 2 and Gazebo, so it is not run here.
+      - run: python -m pytest -q tests
+      - name: Python and shell scripts parse
+        run: |
+          python -m compileall -q 03_matlab 09_simulation-ros2 docs
+          for f in 09_simulation-ros2/*.sh; do bash -n "$f"; done
+      - name: Robot model and worlds are valid XML
+        run: |
+          python - <<'PY'
+          import xml.dom.minidom
+          from pathlib import Path
+          package = Path("09_simulation-ros2/robot_logistique_sim")
+          files = [package / "package.xml", *package.glob("urdf/*.xacro"), *package.glob("worlds/*.sdf")]
+          for file in files:
+              xml.dom.minidom.parse(str(file))
+          print(len(files), "files are valid")
+          PY

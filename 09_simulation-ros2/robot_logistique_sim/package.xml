@@ -3,7 +3,7 @@
   <name>robot_logistique_sim</name>
   <version>1.0.0</version>
   <description>Simulation ROS 2 / Gazebo du robot logistique hospitalier sur le plan de l'HGR Al Idrissi (Kenitra)</description>
-  <maintainer email="oumayma@example.com">Oumayma Nasslahsen</maintainer>
+  <maintainer email="201652048+nasslahsen@users.noreply.github.com">Oumayma Nasslahsen</maintainer>
   <license>MIT</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
   <exec_depend>ros_gz_sim</exec_depend>

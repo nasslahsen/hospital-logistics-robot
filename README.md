@@ -20,8 +20,6 @@ Sized in MATLAB, tested in ROS 2 on a real hospital floor plan.
 
 </div>
 
-<!-- WHY: two or three sentences from Oumayma go here. Why this project? -->
-
 <a href="https://hospital-robot.oumayma.workers.dev/"><img src="docs/images/demo.webp" width="100%" alt="The simulated trip in 3D: the robot leaves the delivery room, takes the corridors, follows the laboratory door with its arm, drives through, and the map shows the whole route"></a>
 
 In a hospital, someone often has to walk a blood sample from one end of the building to the other. We
