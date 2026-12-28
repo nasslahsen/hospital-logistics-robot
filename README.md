@@ -7,7 +7,7 @@
 A robot that carries samples from the delivery room to the laboratory.<br>
 Sized in MATLAB, tested in ROS 2 on a real hospital floor plan.
 
-**[Open it in your browser](https://hospital-robot.oumayma.workers.dev/)**
+**[Open it in your browser](https://hospital-robot.oumayma.workers.dev)**
 
 <p>
 <img src="https://img.shields.io/badge/Python-0F7F8A?logo=python&amp;logoColor=white" alt="Python">
@@ -16,11 +16,13 @@ Sized in MATLAB, tested in ROS 2 on a real hospital floor plan.
 <img src="https://img.shields.io/badge/Gazebo-0F7F8A?logo=gazebo&amp;logoColor=white" alt="Gazebo">
 <img src="https://img.shields.io/badge/Nav2-0F7F8A" alt="Nav2">
 <img src="https://img.shields.io/badge/Ubuntu-0F7F8A?logo=ubuntu&amp;logoColor=white" alt="Ubuntu">
+<img src="https://img.shields.io/badge/Three.js-0F7F8A?logo=threedotjs&amp;logoColor=white" alt="Three.js">
+<img src="https://img.shields.io/badge/Cloudflare-0F7F8A?logo=cloudflare&amp;logoColor=white" alt="Cloudflare">
 </p>
 
 </div>
 
-<a href="https://hospital-robot.oumayma.workers.dev/"><img src="docs/images/demo.webp" width="100%" alt="The simulated trip in 3D: the robot leaves the delivery room, takes the corridors, follows the laboratory door with its arm, drives through, and the map shows the whole route"></a>
+<a href="https://hospital-robot.oumayma.workers.dev"><img src="docs/images/demo.webp" width="100%" alt="The simulated trip in 3D: the robot leaves the delivery room, takes the corridors, follows the laboratory door with its arm, drives through, and the map shows the whole route"></a>
 
 In a hospital, someone often has to walk a blood sample from one end of the building to the other. We
 designed a robot to make that trip, including the door on the way. The film shows one of our measured runs.
@@ -68,8 +70,8 @@ Ten door openings in a row passed without contact, with 9.5 cm to spare at the t
 
 The robot compares what its two lidars see with the map. In this test (run 33), one wheel is 1% larger than
 the robot thinks. If it only counted wheel turns, it would end up 7.5 m off, on the pink path. With the
-lidars, it knows its position to within 25 cm all the way, and it reaches the laboratory. The lit walls show what the lidars can reach,
-computed from the floor plan.
+lidars, it knows its position to within 25 cm all the way, and it reaches the laboratory. The lit walls
+show what the lidars can reach, computed from the floor plan.
 
 ## How it works
 
@@ -88,12 +90,14 @@ MATLAB gives the size of the motors, brakes and suspension, and the simulation t
 
 | Part | Made with |
 |:--|:--|
-| Languages | Python, MATLAB, Bash |
+| Languages | Python, MATLAB, Bash, JavaScript |
 | Sizing | MATLAB R2024b: motion, suspension, motors, braking, thermal box |
 | Simulation | ROS 2 Jazzy, Gazebo Harmonic, RViz |
-| Navigation | Nav2: A* planner, regulated pure pursuit, AMCL localisation |
+| Navigation | Nav2: A* planner, regulated pure pursuit, AMCL localization |
 | Robot and arm | Xacro model, inverse kinematics in Python |
 | Analysis | NumPy, SciPy, Matplotlib, OpenCV |
+| Website | HTML and Three.js, hosted on Cloudflare |
+| Tests | pytest, GitHub Actions |
 
 ## Is it correct?
 
@@ -106,10 +110,15 @@ MATLAB gives the size of the motors, brakes and suspension, and the simulation t
 It is not safe around people yet. The stop zone was too short, and a wider one that grows with speed is
 being tested.
 
-The simulated door turns on command. So we checked the reach and the space, but we
-don't know the force needed to push a real door. The open door also passes 13 cm from the rear lidar, so its safety zone would have to shrink
-there. The jerk peaks at 1.2 m/s³, above the 0.5 m/s³ planned in MATLAB, because Nav2 does not limit it.
-The simulation has no real wheel slip.
+What the simulation does not settle:
+
+- The door turns on command. We checked the reach and the space, but not the force needed to push a real
+  door.
+- The open door passes 13 cm from the rear lidar, so its safety zone would have to shrink there.
+- The jerk peaks at 1.2 m/s³, above the 0.5 m/s³ planned in MATLAB, because Nav2 does not limit it.
+- There is no real wheel slip.
+
+Automatic tests score the saved door and person runs again, and check that the arm reaches its target.
 
 ## Run it yourself
 
@@ -124,7 +133,7 @@ bash lancer_interactif.sh mission
 Gazebo and RViz open, and the robot does the whole trip by itself.
 
 <details>
-<summary>Measured run and MATLAB scripts</summary>
+<summary>Measured run, MATLAB scripts and tests</summary>
 
 For a run without windows that saves its measurements in `resultats/nominal`:
 
@@ -139,6 +148,13 @@ motorisation      % motors and wheels
 distance_arret    % stopping distance and lidar safety fields
 ```
 
+The tests need Python only, not ROS:
+
+```bash
+pip install numpy pillow pytest
+python -m pytest tests
+```
+
 </details>
 
 ## Project structure
@@ -150,6 +166,7 @@ distance_arret    % stopping distance and lidar safety fields
 | `06_rapport-final/` | The figures of the report |
 | `07_presentation/` | A video of the planned route |
 | `09_simulation-ros2/` | The ROS 2 package, launch scripts and results |
+| `tests/` | Automatic tests |
 | `docs/` | The simulation website |
 
 The code comments are in French.
