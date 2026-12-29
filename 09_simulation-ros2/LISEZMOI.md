@@ -44,7 +44,8 @@ L’essai 20 (`resultats/essai20_final/`, sans porte ni bras : 30,0 m en 77 s,
 ## Lancer
 
 Dans Ubuntu 24.04 (WSL) avec ROS 2 Jazzy, le paquet lié dans
-`~/ros2_ws/src` :
+`~/ros2_ws/src` (pour une installation ailleurs que dans `/opt/ros/jazzy`, donner son
+chemin : `ROS_PREFIXE=... bash lancer_mission.sh nominal`) :
 
 ```bash
 bash lancer_mission.sh nominal          # simulation + Nav2 + mission, sorties dans resultats/nominal
@@ -79,6 +80,7 @@ l’odométrie, puis lance Nav2 et `mission.py`.
 | `scripts/generer_monde.py` | carte Nav2 (murs minces, cloison du labo), masque des zones de vitesse, mondes Gazebo `kenitra.sdf`, `kenitra_film.sdf` et `kenitra_direct.sdf`, porte battante du laboratoire |
 | `scripts/regler_nav2.py` | écrit `config/nav2_params.yaml` à partir des paramètres par défaut de Nav2 |
 | `scripts/mission.py` | arrêt devant la porte, ouverture par le bras (modèle géométrique inverse), puis but du laboratoire ; journal à 20 Hz (`journal.csv`, `plan.csv`, `bilan.txt`) |
+| `scripts/garde_personne.py` | arrêt doux et attente devant une personne, entre le lisseur de vitesse et le moniteur de collision |
 | `scripts/analyse.py` | bilan chiffré et figure 29 |
 | `scripts/rejouer.py` | film : replace le robot pose par pose et filme avec la caméra de suivi |
 | `scripts/verifier_scan.py` | contrôle lidar / carte à une pose connue (`resultats/controle_lidar/`) |
@@ -122,7 +124,17 @@ l’odométrie, puis lance Nav2 et `mission.py`.
   avant l’abonnement du contrôleur.
 - **Zone d’arrêt** du moniteur de collision (réglage d’origine) à 5 cm du robot de
   0,70 m, soit 4 cm de l’empreinte Nav2 de 0,72 m : trop courte devant une
-  personne (`resultats/campagne_personne/avant/`, 1 réussite sur 15).
+  personne (`resultats/campagne_personne/avant/`, 1 réussite sur 15). Elle reste
+  en place comme dernier recours, derrière la garde ci-dessous.
+- **Garde devant les personnes** (`garde_personne.py`) : un point vu par un lidar
+  et absent de la carte des murs est un obstacle inconnu. S’il est dans la bande que
+  le robot va balayer (1,8 m au moins, plus longue quand la vitesse monte), le robot
+  s’arrête avec la décélération juste suffisante, ne pivote plus, et repart quand la
+  bande est libre depuis 1 s. Après 15 s sans bouger, l’obstacle est pris pour un
+  objet posé et Nav2 le contourne. Nav2 patiente pendant ce temps
+  (`failure_tolerance` 30 s, `movement_time_allowance` 40 s).
+
+@TABLE@
 
 ## Historique des essais (`resultats/`)
 
@@ -151,6 +163,7 @@ l’odométrie, puis lance Nav2 et `mission.py`.
 | 32 | bloqué à 0,40 m du but | roue droite +1 % ; carte des limites de vitesse non chargée : 1 m/s partout. Le lancement la vérifie désormais |
 | 33 | réussi | essai 32 refait : AMCL 9 / 25 cm, 0,202 m/s² |
 
-Limites : simulation seule (pas de glissement des roues réel, pas de
-personnes en mouvement) ; les obstacles sont le brancard et le chariot de
-soins du plan.
+Limites : simulation seule (pas de glissement des roues réel) ; la personne est un
+cylindre qui traverse toujours au même endroit, à 0,4 m/s. Une personne collée à un mur
+(moins de 0,25 m) ou devant le battant du laboratoire n’est vue que par le moniteur de
+collision, pas par la garde.

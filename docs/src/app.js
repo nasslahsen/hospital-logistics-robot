@@ -4,6 +4,7 @@ import * as T from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { french, number, say, translate } from './lang.js';
+import { people } from './people.js';
 
 translate();
 const PHASES = { 'At the laboratory': 'Au laboratoire', Driving: 'En route', 'Driving through the door': 'Passe la porte', 'Folding the arm': 'Replie le bras', 'Lining up with the door': 'S’aligne sur la porte', 'Opening the door': 'Ouvre la porte', 'Raising the arm': 'Lève le bras' };
@@ -268,6 +269,11 @@ function trip(gltf, data) {
   window.replay = { state, render, jumps, end };
 }
 
-Promise.all([new GLTFLoader().loadAsync('data/robot.glb'), fetch('data/mission.json').then((r) => r.json())])
+const replayData = fetch('data/mission.json').then((r) => r.json());
+Promise.all([replayData, fetch('data/people.json').then((r) => r.json())])
+  .then(([{ walls }, data]) => people($('#people'), data, walls, calm))
+  .catch((error) => { console.error(error); $('#people .lanes').hidden = true; $('#people .choose').hidden = true; });
+
+Promise.all([new GLTFLoader().loadAsync('data/robot.glb'), replayData])
   .then(([gltf, data]) => { trip(gltf, data); })
   .catch((error) => { console.error(error); document.body.classList.add('no-3d'); $('#trip').dataset.sorry = say('The 3D view could not load here. The film shows the same trip.', 'La vue 3D ne se charge pas ici. Le film montre le même trajet.'); });
