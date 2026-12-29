@@ -1,0 +1,2 @@
+Serie comptee, prevue pour 15 passages. L'ordinateur a redemarre pendant le 13e :
+les 12 passages termines sont tous gardes. La suite (9 passages, memes reglages) est dans apres_2/.

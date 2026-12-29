@@ -106,10 +106,15 @@ MATLAB gives the size of the motors, brakes and suspension, and the simulation t
 |:--|:--|
 | The whole trip | Done, within every limit above |
 | Ten door openings in a row | [10 of 10](09_simulation-ros2/resultats/campagne_porte) without contact |
-| A person crossing in front | [1 of 15](09_simulation-ros2/resultats/campagne_personne/avant), with one contact |
+| A person crossing in front, first setting (the one in the project report) | [1 of 15](09_simulation-ros2/resultats/campagne_personne/avant), with one contact |
+| A person crossing in front, with the new guard | 21 of 21 without contact, in two series ([12](09_simulation-ros2/resultats/campagne_personne/apres) and [9](09_simulation-ros2/resultats/campagne_personne/apres_2)) |
 
-It is not safe around people yet. The stop zone was too short, and a wider one that grows with speed is
-being tested.
+The first stop zone was too short. The robot now compares its lidars with the map of the walls, and stops
+for anything unknown in the band it is about to sweep, 1.8 m ahead or more.
+
+This does not make it safe around real people yet: the test has one simulated person, always at the same
+spot and at 0.4 m/s. When that person steps in 0.6 m ahead, the robot brakes at up to 1 m/s², harder than
+the 0.3 m/s² planned for the samples, and once stopped 9 cm away.
 
 What the simulation does not settle:
 

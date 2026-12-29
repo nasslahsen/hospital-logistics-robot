@@ -3,7 +3,7 @@
 For each distance, keeps the first test of each series, from just before the person walks to just after the
 robot has left again. Writes docs/data/people.json. Needs numpy:
 
-  python docs/build_people.py [new series, default campagne_personne/apres]
+  python docs/build_people.py [new series, default campagne_personne/apres and apres_2]
 """
 import importlib.util
 import json
@@ -38,8 +38,9 @@ def series(folder):
 
 
 def main():
-    after = sys.argv[1] if len(sys.argv) > 1 else "campagne_personne/apres"
-    data = {"person": [essais.Y_PERS, essais.R_PERS], "before": series("campagne_personne/avant"), "after": series(after)}
+    after = [series(name) for name in sys.argv[1:] or ("campagne_personne/apres", "campagne_personne/apres_2")]
+    total = {key: sum(part[key] for part in after) for key in ("passed", "contacts", "of")}
+    data = {"person": [essais.Y_PERS, essais.R_PERS], "before": series("campagne_personne/avant"), "after": {**total, "tests": after[0]["tests"]}}
     (DOCS / "data" / "people.json").write_text(json.dumps(data, separators=(",", ":")))
     for name in ("before", "after"):
         print(name, data[name]["passed"], "of", data[name]["of"], {k: v["closest"] for k, v in data[name]["tests"].items()})

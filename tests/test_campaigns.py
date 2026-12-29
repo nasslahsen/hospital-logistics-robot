@@ -52,6 +52,18 @@ def test_one_person_crossing_out_of_fifteen_with_one_contact():
     assert sum(r["contact"] for r in runs) == 1
 
 
+def test_every_person_crossing_succeeds_with_the_guard():
+    essais, folder = load("essais"), SIM / "resultats" / "campagne_personne"
+    runs = [r for name in ("apres", "apres_2") for r in essais.noter_personne(*essais.lire(folder / name))]
+    assert len(runs) == 21
+    assert all(r["reussi"] and not r["contact"] for r in runs)
+
+
+def test_arm_dh_table_matches_the_simulated_arm():
+    dh = load("verifier_dh")
+    assert dh.ecart_max() < 1e-12
+
+
 @pytest.mark.parametrize("target", [(0.60, 0.272, 1.32), (0.80, 0.10, 1.32), (0.70, 0.50, 1.20)])
 def test_arm_reaches_its_target(mission, target):
     (q1, q2, q3, q4), _ = mission.mgi(*target)

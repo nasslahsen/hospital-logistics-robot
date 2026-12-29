@@ -84,6 +84,7 @@ l’odométrie, puis lance Nav2 et `mission.py`.
 | `scripts/analyse.py` | bilan chiffré et figure 29 |
 | `scripts/rejouer.py` | film : replace le robot pose par pose et filme avec la caméra de suivi |
 | `scripts/verifier_scan.py` | contrôle lidar / carte à une pose connue (`resultats/controle_lidar/`) |
+| `scripts/verifier_dh.py` | table DH du bras comparée au robot simulé sur 2 000 poses ; sans ROS, avec numpy |
 | `urdf/robot.urdf.xacro` | robot avec bras à 4 axes (lacet, épaule, coude, poignet, segments de 0,48 m, pince) ; la caméra de suivi n’existe qu’avec `camera:=true` (film) |
 | `lancer_interactif.sh` | simulation en direct avec Gazebo et RViz |
 
@@ -134,7 +135,18 @@ l’odométrie, puis lance Nav2 et `mission.py`.
   objet posé et Nav2 le contourne. Nav2 patiente pendant ce temps
   (`failure_tolerance` 30 s, `movement_time_allowance` 40 s).
 
-@TABLE@
+Traversées de personne, même protocole (`ESSAIS.md`, série C) :
+
+| Personne à | Avant (réglage du rapport) | Avec la garde | Écart minimal avec la garde | Accélération maximale avec la garde |
+|---|---|---|---|---|
+| 1,5 m | 0 sur 5, un contact | 8 sur 8 | 0,68 à 1,05 m | 0,23 m/s² |
+| 1,0 m | 1 sur 5 | 8 sur 8 | 0,24 à 0,52 m | 0,34 m/s² |
+| 0,6 m | 0 sur 5 | 5 sur 5 | 0,09 à 0,28 m | 0,99 m/s² |
+
+La série prévue comptait 15 traversées. L’ordinateur a redémarré pendant la 13e : les 12
+terminées sont gardées (`campagne_personne/apres/`), et 9 autres ont été faites ensuite avec
+les mêmes réglages (`campagne_personne/apres_2/`). Aucune n’a été écartée. À 0,6 m, l’arrêt
+demande plus que les 0,3 m/s² de l’exigence E1 : la personne passe avant les prélèvements.
 
 ## Historique des essais (`resultats/`)
 
