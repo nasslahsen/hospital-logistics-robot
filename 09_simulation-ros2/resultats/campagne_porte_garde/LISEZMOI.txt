@@ -1,4 +1,4 @@
 5 ouvertures prevues avec la garde et la sortie droite. Les 4 premieres sont completes et reussies (aller et
-retour, battant a 11 cm au plus pres). La limite de 30 minutes a coupe la 5e pendant l'ouverture : elle compte
+retour, battant a 11 cm au plus pres). La limite de 30 minutes a coupe la 5e pendant le passage : elle compte
 comme "non reussie" dans bilan.txt, mais le robot n'a rien touche et n'etait pas bloque.
 L'erreur de position n'a pas depasse 6,5 cm : le cas a 11 cm de l'essai 34 ne s'est pas represente.
