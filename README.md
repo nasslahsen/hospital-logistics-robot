@@ -66,11 +66,11 @@ Ten door openings in a row passed without contact, with 9.5 cm to spare at the t
 
 ## Finding its position
 
-<img src="docs/images/position.webp" width="100%" alt="The same trip with one wheel 1% too large. With the lidars, the robot is 16 centimetres off at the end. Counting on the wheels alone, it would be 7.5 metres off">
+<img src="docs/images/position.webp" width="100%" alt="The same trip with one wheel 1% too large. With its lidar, the robot is 16 centimetres off at the end. Counting on the wheels alone, it would be 7.5 metres off">
 
-The robot compares what its two lidars see with the map. In this test (run 33), one wheel is 1% larger than
+The robot compares what its front lidar sees with the map. In this test (run 33), one wheel is 1% larger than
 the robot thinks. If it only counted wheel turns, it would end up 7.5 m off, on the pink path. With the
-lidars, it knows its position to within 25 cm all the way, and it reaches the laboratory. The lit walls
+lidar, it knows its position to within 25 cm all the way, and it reaches the laboratory. The lit walls
 show what the lidars can reach, computed from the floor plan.
 
 ## How it works
