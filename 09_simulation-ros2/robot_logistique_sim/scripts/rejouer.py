@@ -160,7 +160,8 @@ def zone(x, y):
 # texte du film en anglais (les phases du journal restent en francais)
 ANGLAIS = {'recalage devant la porte': 'lining up with the door', 'bras : deploiement': 'arm: unfolding',
            'bras : appui sur la porte': 'arm: touching the door', 'bras : ouverture de la porte': 'arm: opening the door',
-           'passage de la porte': 'driving through the door', 'bras : repli': 'arm: folding',
+           'passage de la porte': 'driving through the door', 'sortie de la porte': 'clearing the door',
+           'bras : repli': 'arm: folding',
            'fermeture de la porte': 'arrived, staff close the door', 'arrivee': 'arrived'}
 
 

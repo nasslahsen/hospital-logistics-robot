@@ -30,6 +30,7 @@ from nav2_simple_commander.robot_navigator import BasicNavigator, TaskResult
 
 DEPART = (27.55, 24.85, -1.5708)
 ARRIVEE = (40.05, 2.15, -1.5708)
+S_SORTIE = 1.1                    # apres la porte, tout droit : le battant finit a y = 5,3 m [m]
 
 # ---- Porte et bras (memes valeurs que generer_monde.py et robot.urdf.xacro)
 PORTE_Y, CHARNIERE_X, BATTANT_E = 6.5, 39.42, 0.04
@@ -104,6 +105,7 @@ class Journal(Node):
         self.pub_q = [self.create_publisher(Float64, f'/bras/{n}', 10) for n in ARTICULATIONS]
         self.pub_porte = self.create_publisher(Float64, '/porte/angle', 10)
         self.pub_cmd = self.create_publisher(Twist, '/cmd_vel', 10)
+        self.pub_cmd_garde = self.create_publisher(Twist, '/cmd_vel_smoothed', 10)   # par la garde et le moniteur
         self.actif = False
         self.create_subscription(Odometry, '/verite_terrain', self.cb_verite, 20)
         self.create_subscription(Odometry, '/odom', self.cb_odom, 20)
@@ -374,6 +376,23 @@ def ouvrir_porte(journal):
     attendre_sim(journal, 1.0, lambda f: journal.commander(
         [a + (b - a) * lisse(f) for a, b in zip(q_fin, q_lache)]))
     attendre_sim(journal, 5.0, lambda f: journal.commander(deplier(REPLIE, q_lache, 1.0 - f)))
+    # tout droit jusqu'a ce que le battant soit derriere : Nav2 tournait de 15 a 20 degres a cote de lui,
+    # et avec 11 cm d'erreur de localisation un coin du robot en etait a 7 cm (essai 34, bloque)
+    journal.phase = 'sortie de la porte'
+    ps, t_s = rob(), journal.t()
+    while journal.t() - t_s < 20.0:
+        pr = rob()
+        s = math.hypot(pr[0] - ps[0], pr[1] - ps[1])
+        if s >= S_SORTIE:
+            break
+        cmd = Twist()
+        cmd.linear.x = 0.20 * lisse(min(1.0, (journal.t() - t_s) / 2.0)) * max(0.15, min(1.0, (S_SORTIE - s) / 0.4))
+        cmd.angular.z = -1.5 * math.atan2(math.sin(pr[2] - DEVANT_PORTE[2]), math.cos(pr[2] - DEVANT_PORTE[2]))
+        journal.pub_cmd_garde.publish(cmd)
+        time.sleep(0.03)
+    for _ in range(5):
+        journal.pub_cmd_garde.publish(arret)
+        time.sleep(0.05)
     journal.phase = 'navigation'
     stats['portee'] = portee
     return stats

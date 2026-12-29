@@ -1,0 +1,4 @@
+Trajet complet avec la garde. Porte ouverte et passee, puis bloque a cote du battant : pose estimee fausse
+de 11 cm, Nav2 tourne de 20 degres pres du battant et son coin en est a 7 cm (11 a 12 cm aux essais 29 a 33). Le moniteur de collision et le
+controleur le gardent a l'arret ; la garde, elle, n'a rien demande. Arrete a la main apres 275 s simulees.
+Correction : apres la porte, le robot roule 1,1 m tout droit avant de rendre la main a Nav2 (mission.py).

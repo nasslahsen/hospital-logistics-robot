@@ -174,6 +174,8 @@ demande plus que les 0,3 m/s² de l’exigence E1 : la personne passe avant les 
 | **31** | **réussi** | **la pince glisse plus tard le long du battant : 0,89 m, 0,211 m/s², E1 respectée** |
 | 32 | bloqué à 0,40 m du but | roue droite +1 % ; carte des limites de vitesse non chargée : 1 m/s partout. Le lancement la vérifie désormais |
 | 33 | réussi | essai 32 refait : AMCL 9 / 25 cm, 0,202 m/s² |
+| 34 | bloqué après la porte | garde ajoutée ; pose estimée fausse de 11 cm : Nav2 tourne contre le battant ouvert, coin à 7 cm |
+| 35 | réussi | après la porte, 1,1 m tout droit avant de rendre la main à Nav2 : 150,7 s, 0,227 m/s², battant à 11 cm au plus près |
 
 Limites : simulation seule (pas de glissement des roues réel) ; la personne est un
 cylindre qui traverse toujours au même endroit, à 0,4 m/s. Une personne collée à un mur

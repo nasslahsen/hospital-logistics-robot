@@ -104,7 +104,7 @@ MATLAB gives the size of the motors, brakes and suspension, and the simulation t
 
 | Tested in simulation | Result |
 |:--|:--|
-| The whole trip | Done, within every limit above |
+| The whole trip | Done, within every limit above, and [again with the new guard](09_simulation-ros2/resultats/essai35_sortie_droite) |
 | Ten door openings in a row | [10 of 10](09_simulation-ros2/resultats/campagne_porte) without contact |
 | A person crossing in front, first setting (the one in the project report) | [1 of 15](09_simulation-ros2/resultats/campagne_personne/avant), with one contact |
 | A person crossing in front, with the new guard | 21 of 21 without contact, in two series ([12](09_simulation-ros2/resultats/campagne_personne/apres) and [9](09_simulation-ros2/resultats/campagne_personne/apres_2)) |
