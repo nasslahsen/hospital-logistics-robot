@@ -1,0 +1,6 @@
+essai,arrivee_nav,ecart_arrivee_m,erreur_pose_x_m,erreur_pose_y_m,erreur_cap_deg,erreur_pose_max_m,portee_m,marge_battant_m,marge_montants_m,duree_s,angle_final_deg,reussi,retour_nav,marge_retour_m
+1,True,0.1386,0.0462,-0.0002,-0.0277,0.0462,0.8818,0.1083,0.249,50.988,85.0,True,True,0.1955
+2,True,0.134,0.0192,-0.0,-0.0923,0.0193,0.883,0.1392,0.2215,50.816,85.0,True,True,0.1209
+3,True,0.1403,0.0647,0.0,-0.0602,0.0647,0.9103,0.1269,0.2332,50.976,85.0,True,True,0.1957
+4,True,0.1495,0.0142,-0.0002,-0.0614,0.0143,0.8979,0.1604,0.1992,50.848,85.0,True,True,0.1577
+5,True,0.1425,,,,,,,,,,False,,

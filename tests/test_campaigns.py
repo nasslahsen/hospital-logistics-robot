@@ -44,6 +44,14 @@ def test_ten_door_openings_out_of_ten():
     assert tightest == pytest.approx(0.095, abs=0.001)
 
 
+def test_four_door_openings_with_the_guard():
+    essais = load("essais")
+    runs = essais.noter_porte(*essais.lire(SIM / "resultats" / "campagne_porte_garde"))
+    finished = [r for r in runs if "marge_battant_m" in r]  # the time limit cut the fifth one short
+    assert len(runs) == 5 and len(finished) == 4
+    assert all(r["reussi"] and r["retour_nav"] for r in finished)
+
+
 def test_one_person_crossing_out_of_fifteen_with_one_contact():
     essais = load("essais")
     runs = essais.noter_personne(*essais.lire(SIM / "resultats" / "campagne_personne" / "avant"))
