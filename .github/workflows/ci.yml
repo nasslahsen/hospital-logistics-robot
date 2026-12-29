@@ -20,6 +20,8 @@ jobs:
       - run: pip install numpy pillow pytest
       # The simulation itself needs ROS 2 and Gazebo, so it is not run here.
       - run: python -m pytest -q tests
+      - name: The website's figures match the MATLAB results
+        run: node --test tests/models.test.mjs
       - name: Python and shell scripts parse
         run: |
           python -m compileall -q 03_matlab 09_simulation-ros2 docs

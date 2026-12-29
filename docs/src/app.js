@@ -3,6 +3,10 @@
 import * as T from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { french, number, say, translate } from './lang.js';
+
+translate();
+const PHASES = { 'At the laboratory': 'Au laboratoire', Driving: 'En route', 'Driving through the door': 'Passe la porte', 'Folding the arm': 'Replie le bras', 'Lining up with the door': 'S’aligne sur la porte', 'Opening the door': 'Ouvre la porte', 'Raising the arm': 'Lève le bras' };
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -199,14 +203,14 @@ function trip(gltf, data) {
     // Readouts
     range.value = state.t;
     range.style.setProperty('--at', `${state.t / end * 100}%`);
-    $('#speed').textContent = Math.max(0, v(4)).toFixed(2);
-    $('#distance').textContent = mix(driven[lo], driven[hi], f).toFixed(1);
-    $('#phase').textContent = data.phases[a[11]];
+    $('#speed').textContent = number(Math.max(0, v(4)), 2);
+    $('#distance').textContent = number(mix(driven[lo], driven[hi], f), 1);
+    $('#phase').textContent = french ? PHASES[data.phases[a[11]]] : data.phases[a[11]];
   }
 
   const render = (dt = 0) => { place(dt); s.draw(); };
   s.redraw = () => render();
-  const setPlaying = (on) => { state.playing = on; play.classList.toggle('on', on); play.setAttribute('aria-label', on ? 'Pause' : 'Play'); };
+  const setPlaying = (on) => { state.playing = on; play.classList.toggle('on', on); play.setAttribute('aria-label', on ? 'Pause' : say('Play', 'Lecture')); };
   play.onclick = () => { state.rate = 4; if (state.t >= end) state.t = 0; setPlaying(!state.playing); };
   range.oninput = () => { state.t = +range.value; settle(); };
   const choose = (buttons, button) => buttons.forEach((b) => b.setAttribute('aria-pressed', b === button));
@@ -266,4 +270,4 @@ function trip(gltf, data) {
 
 Promise.all([new GLTFLoader().loadAsync('data/robot.glb'), fetch('data/mission.json').then((r) => r.json())])
   .then(([gltf, data]) => { trip(gltf, data); })
-  .catch((error) => { console.error(error); document.body.classList.add('no-3d'); });
+  .catch((error) => { console.error(error); document.body.classList.add('no-3d'); $('#trip').dataset.sorry = say('The 3D view could not load here. The film shows the same trip.', 'La vue 3D ne se charge pas ici. Le film montre le même trajet.'); });

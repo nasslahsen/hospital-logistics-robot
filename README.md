@@ -7,7 +7,7 @@
 A robot that carries samples from the delivery room to the laboratory.<br>
 Sized in MATLAB, tested in ROS 2 on a real hospital floor plan.
 
-**[Open it in your browser](https://hospital-robot.oumayma.workers.dev)**
+**[Open it in your browser](https://hospital-robot.oumayma.workers.dev)** · **[See how it was sized](https://hospital-robot.oumayma.workers.dev/design)** · [Français](https://hospital-robot.oumayma.workers.dev/?lang=fr)
 
 <p>
 <img src="https://img.shields.io/badge/Python-0F7F8A?logo=python&amp;logoColor=white" alt="Python">
@@ -86,6 +86,7 @@ flowchart LR
 ```
 
 MATLAB gives the size of the motors, brakes and suspension, and the simulation tests them in the hospital.
+[Move the sliders](https://hospital-robot.oumayma.workers.dev/design) to see how the slope, the load or the speed changes each part.
 [See the simulation notes](09_simulation-ros2/LISEZMOI.md), in French.
 
 | Part | Made with |
@@ -119,6 +120,7 @@ What the simulation does not settle:
 - There is no real wheel slip.
 
 Automatic tests score the saved door and person runs again, and check that the arm reaches its target.
+They also check that the website's live figures give the same numbers as MATLAB.
 
 ## Run it yourself
 
