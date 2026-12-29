@@ -5,6 +5,8 @@
 #   ex. campagne : bash lancer_mission.sh campagne_porte false 0.0 essais.py porte 10
 #   erreur_rayon : 0.01 = roue droite 1 % plus grande que pour l'odometrie
 set -e
+# Installation de ROS 2 : /opt/ros/jazzy, ou un autre prefixe (ex. environnement conda RoboStack)
+ROS_PREFIXE=${ROS_PREFIXE:-/opt/ros/jazzy}
 ESSAI=${1:-nominal}
 GUI=${2:-false}
 ERR=${3:-0.0}
@@ -18,8 +20,9 @@ nettoyer() {
   pkill -INT -f "ros2 launch robot_logistique_sim" 2>/dev/null || true
   sleep 3
   pkill -9 -f "gz sim" 2>/dev/null || true
-  pkill -f "/opt/ros/jazzy/lib/" 2>/dev/null || true
+  pkill -f "$ROS_PREFIXE/lib/" 2>/dev/null || true
   pkill -9 -f "scripts/(mission|essais).py" 2>/dev/null || true
+  pkill -9 -f "robot_logistique_sim/garde_personne.py" 2>/dev/null || true
   sleep 2
   # verrous FastDDS laisses par les processus tues : sinon ROS ne voit plus les sujets
   rm -f /dev/shm/fastrtps_* /dev/shm/sem.fastrtps_* 2>/dev/null || true
@@ -27,17 +30,17 @@ nettoyer() {
 nettoyer
 trap nettoyer EXIT
 WS=~/ros2_ws
-source /opt/ros/jazzy/setup.bash
+source $ROS_PREFIXE/setup.bash
 mkdir -p $WS/src
 ln -sfn "$ICI/robot_logistique_sim" $WS/src/robot_logistique_sim
 python3 "$ICI/robot_logistique_sim/scripts/regler_nav2.py" \
-  /opt/ros/jazzy/share/nav2_bringup/params/nav2_params.yaml "$ICI/robot_logistique_sim/config/nav2_params.yaml"
+  $ROS_PREFIXE/share/nav2_bringup/params/nav2_params.yaml "$ICI/robot_logistique_sim/config/nav2_params.yaml"
 cd $WS && colcon build --symlink-install --packages-select robot_logistique_sim > /tmp/colcon.log 2>&1 || { tail -20 /tmp/colcon.log; exit 1; }
 source $WS/install/setup.bash
 # Rendu des capteurs sur le processeur (llvmpipe) : mesure sur 3 min, environ
 # 0,25 x temps reel, contre 0,03 x avec le GPU Intel via D3D12 (relecture lente)
 export LIBGL_ALWAYS_SOFTWARE=1
-export LP_NUM_THREADS=8
+export LP_NUM_THREADS=${LP_NUM_THREADS:-8}
 ros2 launch robot_logistique_sim simulation.launch.py gui:=$GUI partie:=sim erreur_rayon:=$ERR > /tmp/simulation.log 2>&1 &
 SIM=$!
 # Nav2 seulement quand l'odometrie arrive (premier rendu des capteurs : 1 a 2 min)

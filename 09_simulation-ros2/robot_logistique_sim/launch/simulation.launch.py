@@ -62,6 +62,8 @@ def generate_launch_description():
              output='screen',
              parameters=[{'autostart': True, 'node_names': ['filter_mask_server', 'costmap_filter_info_server'], **sim}]),
     ]
+    # Arret doux et attente devant une personne, entre le lisseur de vitesse et le moniteur de collision
+    garde = Node(package='robot_logistique_sim', executable='garde_personne.py', output='screen', parameters=[sim])
     rviz_node = Node(package='rviz2', executable='rviz2', condition=IfCondition(rviz),
                      arguments=['-d', os.path.join(nav2, 'rviz', 'nav2_default_view.rviz')], parameters=[sim])
 
@@ -76,7 +78,7 @@ def generate_launch_description():
         DeclareLaunchArgument('erreur_rayon', default_value='0.0'),
         DeclareLaunchArgument('params', default_value='nav2_params.yaml'),
         GroupAction([gazebo, rsp, spawn, pont], condition=si('tout', 'sim')),
-        TimerAction(period=8.0, actions=[navigation, *filtres], condition=si('tout')),
-        GroupAction([navigation, *filtres], condition=si('nav')),
+        TimerAction(period=8.0, actions=[navigation, *filtres, garde], condition=si('tout')),
+        GroupAction([navigation, *filtres, garde], condition=si('nav')),
         rviz_node,
     ])

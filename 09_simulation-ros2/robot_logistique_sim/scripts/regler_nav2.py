@@ -53,6 +53,9 @@ c['FollowPath'] = {
     'use_rotate_to_heading': True, 'allow_reversing': False, 'rotate_to_heading_min_angle': 0.785,
     'max_angular_accel': 1.5, 'max_robot_pose_search_dist': 10.0, 'interpolate_curvature_after_goal': False,
 }
+# Attente devant une personne (garde_personne.py) : 15 s au plus, sans que Nav2 abandonne ou tente une manoeuvre
+c['failure_tolerance'] = 30.0
+c['progress_checker']['movement_time_allowance'] = 40.0
 c['general_goal_checker'].update(xy_goal_tolerance=0.10, yaw_goal_tolerance=0.30)
 
 
@@ -115,7 +118,7 @@ p('velocity_smoother').update(max_velocity=[1.0, 0.0, 1.0], min_velocity=[0.0, 0
 m = p('collision_monitor')
 for k in ('PolygonStop', 'PolygonSlow', 'FootprintApproach', 'scan', 'pointcloud', 'Approche'):
     m.pop(k, None)
-m.update(base_frame_id='base_footprint', enable_stamped_cmd_vel=False,
+m.update(base_frame_id='base_footprint', enable_stamped_cmd_vel=False, cmd_vel_in_topic='cmd_vel_garde',
          polygons=['ZoneArret'], observation_sources=['scan_avant', 'scan_arriere'])
 # Zone d'arret a 4 cm du gabarit (0,36 m) : a 10 cm, le coin d'un mur y entrait
 # dans le virage du labo et bloquait aussi les manoeuvres de degagement (essai 16).

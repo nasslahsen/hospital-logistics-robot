@@ -1,0 +1,3 @@
+Mise au point 2 (1 passage par distance), pas comptee dans la serie.
+Premier essai de garde_personne.py : 3 passages reussis sur 3. Les reglages n'ont plus change ensuite.
+Avant ce passage, l'ancien reglage a ete relance sur la meme machine : 0 sur 3, comme dans "avant".
