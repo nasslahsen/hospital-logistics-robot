@@ -1,0 +1,12 @@
+Series door: 1 passed out of 1
+ecart_arrivee_m: mean 0.111, standard deviation 0.000, min 0.111, max 0.111 (1 values)
+erreur_pose_x_m: mean 0.062, standard deviation 0.000, min 0.062, max 0.062 (1 values)
+erreur_pose_y_m: mean -0.000, standard deviation 0.000, min -0.000, max -0.000 (1 values)
+erreur_cap_deg: mean -0.143, standard deviation 0.000, min -0.143, max -0.143 (1 values)
+erreur_pose_max_m: mean 0.062, standard deviation 0.000, min 0.062, max 0.062 (1 values)
+portee_m: mean 0.877, standard deviation 0.000, min 0.877, max 0.877 (1 values)
+marge_battant_m: mean 0.109, standard deviation 0.000, min 0.109, max 0.109 (1 values)
+marge_montants_m: mean 0.228, standard deviation 0.000, min 0.228, max 0.228 (1 values)
+duree_s: mean 39.928, standard deviation 0.000, min 39.928, max 39.928 (1 values)
+angle_final_deg: mean 85.000, standard deviation 0.000, min 85.000, max 85.000 (1 values)
+marge_retour_m: mean 0.060, standard deviation 0.000, min 0.060, max 0.060 (1 values)

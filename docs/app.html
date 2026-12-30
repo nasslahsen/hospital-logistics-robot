@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-fr="Robot hospitalier, l’app">Hospital robot app</title>
+<meta name="description" content="Replay the simulated trip of the hospital robot in 3D, moment by moment." data-fr="Revoyez en 3D le trajet simulé du robot hospitalier, moment par moment.">
+<meta property="og:title" content="Hospital robot app">
+<meta property="og:description" content="Replay the simulated trip in 3D, moment by moment.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hospital-robot.oumayma.workers.dev/app">
+<meta property="og:image" content="https://hospital-robot.oumayma.workers.dev/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffb21a">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body class="app">
+<header class="bar-top"><a class="which" href="./" data-keep><img src="icon.svg" width="38" height="38" alt=""><span data-fr="Robot hospitalier">Hospital robot</span></a><nav class="tabs" aria-label="App"><a href="app" data-keep data-tab="trip" aria-current="page" data-fr="Trajet">Trip</a><a href="app#person" data-keep data-tab="person" data-fr="Personne">Person</a><a href="design" data-keep data-fr="Conception">Design</a></nav><nav><a class="lang" href="?lang=fr" lang="fr" aria-label="Français">FR</a></nav></header>
+<main>
+<div id="trip">
+      <canvas aria-label="3D replay of the robot driving through the hospital" data-fr-label="Trajet du robot dans l’hôpital, rejoué en 3D"></canvas>
+      <video src="film.mp4" poster="film.jpg" controls muted playsinline preload="none" width="1280" height="720" hidden></video>
+      <p class="now"><b id="phase">Driving</b><span><span id="distance">0.0</span> m</span><span><span id="speed">0.00</span> m/s</span></p>
+      <div class="seg" role="group" aria-label="View" data-fr-label="Vue"><button type="button" data-view="front" aria-pressed="true" data-fr="Face">Front</button><button type="button" data-view="behind" aria-pressed="false" data-fr="Dos">Behind</button><button type="button" data-view="map" aria-pressed="false" data-fr="Plan">Map</button><button type="button" data-view="film" aria-pressed="false" data-fr="Film">Film</button></div>
+      <div class="moments" role="group" aria-label="Moment of the trip" data-fr-label="Moment du trajet"><button type="button" data-jump="room" data-fr="Départ">Delivery room</button><button type="button" data-jump="corridor" data-fr="Couloir">Corridor</button><button type="button" data-jump="door" data-fr="Porte">Door</button><button type="button" data-jump="lab" data-fr="Laboratoire">Laboratory</button></div>
+      <div class="bar">
+        <button class="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M7 4.5v15l12.5-7.5z"/><path class="b" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+        <input type="range" min="0" max="100" step="0.05" value="0" aria-label="Time in the trip" data-fr-label="Temps dans le trajet">
+        <div class="speed" role="group" aria-label="Speed" data-fr-label="Vitesse"><button type="button" data-rate="1">1×</button><button type="button" data-rate="4">4×</button><button type="button" data-rate="10">10×</button></div>
+      </div>
+    </div>
+
+<section id="people" hidden>
+  <div class="top"><h1 data-fr="Quand quelqu’un passe devant">When someone steps in front</h1><p class="lead" data-fr="Au moment du rapport, il s’arrêtait trop tard : 1 traversée réussie sur 15. Depuis, il surveille plus loin devant lui : 21 sur 21, sans contact.">When the project report was written, it stopped too late: 1 crossing in 15 worked. It has since learned to watch further ahead: 21 out of 21, without contact.</p></div>
+  <div class="choose"><button class="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M7 4.5v15l12.5-7.5z"/><path class="b" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button><span data-fr="La personne entre à">The person steps in at</span><div class="seg" role="group"><button type="button" data-gap="1.5" aria-pressed="false" data-fr="1,5&nbsp;m">1.5&nbsp;m</button><button type="button" data-gap="1.0" aria-pressed="true">1&nbsp;m</button><button type="button" data-gap="0.6" aria-pressed="false" data-fr="0,6&nbsp;m">0.6&nbsp;m</button></div></div>
+  <div class="lanes"><div class="lane before" data-lane="before"><div class="floor"></div><div class="read"><h3 data-fr="Avant">Before</h3><p><b class="value"></b> <span class="label"></span></p></div></div><div class="lane after" data-lane="after"><div class="floor"></div><div class="read"><h3 data-fr="Maintenant">Now</h3><p><b class="value"></b> <span class="label"></span></p></div></div></div>
+</section>
+</main>
+</body>
+</html>

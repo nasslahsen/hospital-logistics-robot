@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-fr="La conception du robot hospitalier">Designing the hospital robot</title>
+<meta name="description" content="How the hospital robot was sized: wheels, suspension, motors, brakes and cold box, in live figures." data-fr="Comment le robot a été dimensionné : roues, suspension, moteurs, freins et conteneur, en figures interactives.">
+<meta property="og:title" content="Designing the hospital robot">
+<meta property="og:description" content="Wheels, suspension, motors, brakes and cold box, in live figures.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hospital-robot.oumayma.workers.dev/design">
+<meta property="og:image" content="https://hospital-robot.oumayma.workers.dev/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffb21a">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="design.js"></script>
+</head>
+<body class="with-tabs">
+<header class="bar-top"><a class="which" href="./" data-keep><img src="icon.svg" width="38" height="38" alt=""><span data-fr="Robot hospitalier">Hospital robot</span></a><nav class="tabs" aria-label="App"><a href="app" data-keep data-tab="trip" data-fr="Trajet">Trip</a><a href="app#person" data-keep data-tab="person" data-fr="Personne">Person</a><a href="design" data-keep aria-current="page" data-fr="Conception">Design</a></nav><nav><a class="lang" href="?lang=fr" lang="fr" aria-label="Français">FR</a></nav></header>
+<main id="top">
+<section class="top intro">
+  <h1 data-fr="La conception derrière le trajet">The design behind the trip</h1>
+  <p class="lead" data-fr="Chaque partie a été dimensionnée dans MATLAB avant la simulation. Bougez les curseurs : les figures utilisent les mêmes équations.">Every part was sized in MATLAB before the simulation. Move the sliders: the figures run the same equations.</p>
+</section>
+<ul class="limits">
+  <li><b data-fr="0,21&nbsp;m/s²">0.21&nbsp;m/s²</b><span data-fr="au plus sur la charge, pour une limite de 0,3">at most on the load, for a limit of 0.3</span><i data-fr="Simulé">Simulated</i></li>
+  <li><b data-fr="6,0&nbsp;°C">6.0&nbsp;°C</b><span data-fr="dans le conteneur après 45 minutes, pour une limite de 8">in the box after 45 minutes, for a limit of 8</span><i data-fr="Calculé">Calculated</i></li>
+  <li><b>2 min 25 s</b><span data-fr="d’une salle à l’autre, pour une limite de 10 minutes">from room to room, for a limit of 10 minutes</span><i data-fr="Simulé">Simulated</i></li>
+</ul>
+<section class="study" id="wheels" style="--g:#c4501a">
+  <div class="say"><h2 data-fr="Pourquoi il lui faut un lidar">Why it needs a lidar</h2><p data-fr="Les roues seules ne suffisent pas pour se situer. Agrandissez un peu la roue droite : voici où finit le robot, alors qu’il se croit encore sur le trajet blanc.">Wheels alone are not enough to know where you are. Make the right one slightly larger, and see where the robot ends up while it still believes it is on the white route.</p><div class="sliders"><label><span><span data-fr="Roue droite trop grande de">Right wheel too large by</span><b data-out="error"></b></span><input type="range" name="error" min="0" max="1" step="0.1" value="0.5"></label></div></div>
+  <div class="show"><div class="live"></div><ul class="outs"><li><b data-out="off"></b><span data-fr="du laboratoire à l’arrivée">from the laboratory at the end</span></li><li><b data-out="mm"></b><span data-fr="de trop sur une roue de 150 mm">too much on a 150 mm wheel</span></li></ul></div>
+  <p class="note" data-fr="Le trajet vient de A*. Il trouve les mêmes 30,28 m que Dijkstra en explorant quatre fois moins de cases. Dans MATLAB, le pure pursuit garde ensuite le robot à moins de 3,3 cm de ce trajet.">The route itself comes from A*. It finds the same 30.28 m as Dijkstra and searches four times fewer cells. In MATLAB, pure pursuit then keeps the robot within 3.3 cm of it.</p>
+</section>
+<section class="study" id="suspension" style="--g:#4a35c9">
+  <div class="say"><h2 data-fr="Un trajet doux pour les tubes de sang">A soft ride for blood tubes</h2><p data-fr="Un seuil d’ascenseur suffit à secouer un tube. Les bacs reposent sur un ressort et un amortisseur, choisis pour un bac de 10 kg.">A lift threshold is enough to shake a tube. The trays rest on a spring and a damper, chosen for a 10 kg tray.</p><div class="sliders"><label><span><span data-fr="Hauteur de la marche">Height of the step</span><b data-out="height"></b></span><input type="range" name="height" min="1" max="12" step="1" value="5"></label><label><span><span data-fr="Vitesse du robot">Speed of the robot</span><b data-out="speed"></b></span><input type="range" name="speed" min="0.3" max="1" step="0.1" value="1"></label></div></div>
+  <div class="show"><div class="live"></div><ul class="outs"><li><b data-out="fixed"></b><span data-fr="au pic, bac fixe">peak on a fixed tray</span></li><li><b data-out="peak"></b><span data-fr="au pic, bac suspendu">peak on the sprung tray</span></li><li><b data-out="travel"></b><span data-fr="de course, pour 10 mm disponibles">of travel, for 10 mm available</span></li></ul></div>
+  <p class="note" data-fr="Le démarrage est doux aussi : la vitesse suit un profil en S, avec un jerk de 0,5 m/s³ au plus. Il ne faut que 0,6 s de plus pour atteindre 1 m/s.">Starting is gentle too: the speed follows an S-shaped profile, with a jerk of 0.5 m/s³ at most. It takes only 0.6 s longer to reach 1 m/s.</p>
+</section>
+<section class="study" id="motors" style="--g:#0b7f78">
+  <div class="say"><h2 data-fr="Des moteurs qui montent la rampe">Motors that manage the ramp</h2><p data-fr="En pleine charge, le robot pèse 130 kg, et il doit monter une rampe de 5 %. Chaque roue motrice a un moteur maxon de 70 W et un réducteur 36:1.">Fully loaded, the robot weighs 130 kg, and it must climb a 5% ramp. Each driving wheel has a 70 W maxon motor and a 36:1 gearbox.</p><div class="sliders"><label><span><span data-fr="Pente">Slope</span><b data-out="slope"></b></span><input type="range" name="slope" min="0" max="10" step="1" value="5"></label><label><span><span data-fr="Charge transportée">Load carried</span><b data-out="load"></b></span><input type="range" name="load" min="0" max="50" step="5" value="50"></label></div></div>
+  <div class="show"><div class="live"></div><ul class="outs"><li><b data-out="torque"></b><span data-fr="par moteur, à 1 m/s constant">per motor, at a steady 1 m/s</span></li><li><b data-out="share"></b><span data-fr="de son couple nominal">of its rated torque</span></li><li><b data-out="hold"></b><span data-fr="le couple de frein nécessaire pour le tenir">the brake torque needed to hold it</span></li></ul><p class="verdict" data-out="verdict"></p></div>
+  <p class="note" data-fr="La rampe à pleine charge demande 98 % du couple nominal, et y démarrer 1,39 fois ce couple pendant quelques secondes. Le rendement du réducteur est pris à 81 %.">The full ramp takes 98% of the rated torque, and starting on it 1.39 times that torque for a few seconds. The gearbox efficiency is taken as 81%.</p>
+</section>
+<section class="study" id="braking" style="--g:#a81f45">
+  <div class="say"><h2 data-fr="La distance qu’il lui faut pour s’arrêter">How far it needs to stop</h2><p data-fr="Le lidar voit, les freins se ferment, puis le robot ralentit. Le champ de protection doit couvrir tout cela, plus 10 cm pour les erreurs de mesure.">The lidar sees, the brakes close, then the robot slows down. The safety zone must cover all of that, plus 10 cm for measurement errors.</p><div class="sliders"><label><span><span data-fr="Vitesse">Speed</span><b data-out="speed"></b></span><input type="range" name="speed" min="0.1" max="1.2" step="0.1" value="1"></label><label><span><span data-fr="Descente d’une rampe de">Going down a ramp of</span><b data-out="slope"></b></span><input type="range" name="slope" min="0" max="5" step="1" value="5"></label></div></div>
+  <div class="show"><div class="live"></div><ul class="outs"><li><b data-out="thinking"></b><span data-fr="avant que les freins agissent">before the brakes bite</span></li><li><b data-out="braking"></b><span data-fr="de freinage">of braking</span></li><li><b data-out="field"></b><span data-fr="de champ de protection">of safety zone</span></li></ul></div>
+  <p class="note" data-fr="En pleine charge, avec les deux freins seuls, à 90 % de leur couple. Le lidar choisi, un SICK nanoScan3, protège jusqu’à 3 m.">Fully loaded, on the two brakes alone, at 90% of their torque. The lidar we chose, a SICK nanoScan3, protects up to 3 m.</p>
+</section>
+<section class="study" id="cold" style="--g:#1f5fa8">
+  <div class="say"><h2 data-fr="45 minutes au froid">45 minutes in the cold</h2><p data-fr="Les prélèvements doivent rester entre 2 et 8 °C. Le conteneur a un volume de 30 litres, 2 kg de gel froid et une couche de mousse. Le couvercle s’ouvre six fois en route.">Samples must stay between 2 and 8 °C. The box holds 30 litres, 2 kg of cold gel and a layer of foam. The lid opens six times on the way.</p><div class="sliders"><label><span><span data-fr="Température du couloir">Corridor temperature</span><b data-out="outside"></b></span><input type="range" name="outside" min="20" max="40" step="1" value="30"></label><label><span><span data-fr="Épaisseur de mousse">Foam thickness</span><b data-out="foam"></b></span><input type="range" name="foam" min="10" max="60" step="5" value="40"></label></div></div>
+  <div class="show"><div class="live"></div><ul class="outs"><li><b data-out="end"></b><span data-fr="après 45 minutes">after 45 minutes</span></li></ul><p class="verdict" data-out="verdict"></p></div>
+  <p class="note" data-fr="Nous avons retenu 40 mm de mousse. Dans un couloir à 30 °C, le conteneur atteindrait 8 °C après 81 minutes.">We kept 40 mm of foam. In a corridor at 30 °C, the box would reach 8 °C after 81 minutes.</p>
+</section>
+<section id="files">
+  <div class="top"><h2 data-fr="Où tout se trouve">Where everything is</h2><p class="lead" data-fr="Chaque script se lance seul et écrit ses résultats. Les commentaires sont en français.">Each script runs on its own and saves its results. The comments are in French.</p></div>
+  <ul class="index">
+<li><h3 data-fr="Exigences">Requirements</h3><p data-fr="0,3 m/s² sur la charge, 2 à 8 °C pendant 45 min, livraison en 10 min">0.3 m/s² on the load, 2 to 8 °C for 45 min, delivery within 10 min</p><p class="files"><a href="https://github.com/nasslahsen/hospital-logistics-robot/blob/main/matlab/parameters.m">parameters.m</a></p></li>
+<li><h3 data-fr="Cinématique et trajet">Motion and route</h3><p data-fr="Modèles direct et inverse, A* et Dijkstra, pure pursuit, erreur de roue de 1 %">Direct and inverse models, A* and Dijkstra, pure pursuit, 1% wheel error</p><p class="files"><a href="https://github.com/nasslahsen/hospital-logistics-robot/blob/main/matlab/kinematics.m">kinematics.m</a><a href="https://github.com/nasslahsen/hospital-logistics-robot/blob/main/matlab/path_tracking.m">path_tracking.m</a></p></li>
+<li><h3 data-fr="Mouvement doux">Smooth motion</h3><p data-fr="Profil de vitesse en S, ressort et amortisseur sous les bacs">S-shaped speed profile, spring and damper under the trays</p><p class="files"><a href="https://github.com/nasslahsen/hospital-logistics-robot/blob/main/matlab/s_curve.m">s_curve.m</a><a href="https://github.com/nasslahsen/hospital-logistics-robot/blob/main/matlab/suspension.m">suspension.m</a></p></li>
+<li><h3 data-fr="Moteurs et freins">Motors and brakes</h3><p data-fr="Couple et puissance, choix du moteur, du réducteur, du codeur et du frein">Torque and power, choice of motor, gearbox, encoder and brake</p><p class="files"><a href="https://github.com/nasslahsen/hospital-logistics-robot/blob/main/matlab/motor_sizing.m">motor_sizing.m</a></p></li>
+<li><h3 data-fr="Sécurité">Safety</h3><p data-fr="Distance d’arrêt, champs de protection et de ralentissement, frein en panne">Stopping distance, protection and slow-down zones, failed brake</p><p class="files"><a href="https://github.com/nasslahsen/hospital-logistics-robot/blob/main/matlab/stopping_distance.m">stopping_distance.m</a></p></li>
+<li><h3 data-fr="Conteneur">Transport box</h3><p data-fr="Bilan thermique, isolation, durée avant 8 °C">Heat balance, insulation, time before 8 °C</p><p class="files"><a href="https://github.com/nasslahsen/hospital-logistics-robot/blob/main/matlab/thermal_budget.m">thermal_budget.m</a></p></li>
+<li><h3 data-fr="Trajet complet">Whole trip</h3><p data-fr="35 essais numérotés dans ROS 2 et Gazebo, avec leurs journaux">35 numbered runs in ROS 2 and Gazebo, with their logs</p><p class="files"><a href="https://github.com/nasslahsen/hospital-logistics-robot/blob/main/simulation/README.md">README.md</a><a href="https://github.com/nasslahsen/hospital-logistics-robot/blob/main/simulation/TEST_PLAN.md">TEST_PLAN.md</a></p></li>
+  </ul>
+</section>
+</main>
+<footer class="end"><a class="which" href="./" data-keep><img src="icon.svg" width="28" height="28" alt=""><span data-fr="Robot hospitalier">Hospital robot</span></a><span><a href="https://github.com/nasslahsen/hospital-logistics-robot" data-fr="Code sur GitHub">Code on GitHub</a></span></footer>
+</body>
+</html>

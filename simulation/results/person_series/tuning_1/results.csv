@@ -1,0 +1,4 @@
+essai,distance_visee_m,but_atteint,reussi,ecart_min_m,contact,a_max,distance_reelle_m,vitesse_entree,temps_arret_s,distance_arret_m,deplacement_m,rotation_deg,reprise_s
+1,1.5,True,False,-0.309,True,1.8938,1.4753,0.4,6.6,2.3675,0.2434,10.747,0.0
+2,1.0,True,False,0.0653,False,1.8926,0.914,0.4,2.1,0.79,0.0155,10.2251,0.0
+3,0.6,True,False,0.0297,False,2.0003,0.5019,0.4,1.0,0.3812,0.0001,26.4813,3.752

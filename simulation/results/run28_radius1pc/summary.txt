@@ -1,0 +1,7 @@
+mission succeeded
+duration (simulated time) 142.4 s
+samples 2849
+in front of the door: (40.03, 7.19), off by 0.09 m
+door sequence: 39.1 s, largest reach used 0.92 m of 0.96 m
+estimated pose at the door (lidar + AMCL) - true: dx +0.038 m, dy +0.000 m, dyaw -0.02 deg
+largest error of the estimated pose during the passage: 0.038 m

@@ -1,0 +1,42 @@
+--- Planning (grid 549 x 282, resolution 0.10 m) ---
+A*       : length 30.28 m, 9880 expanded nodes, 0.27 s
+Dijkstra : length 30.28 m, 39904 expanded nodes, 0.50 s
+Length difference A* / Dijkstra: 0.00e+00 m; ratio of expanded nodes: 4.04
+A* with a clearance cost (d_conf = 1.0 m, lambda = 2): length 31.23 m (+3.1 %), 10393 nodes
+Smallest gap between robot and obstacle along the path: A* distance 0.100 m, A* clearance 0.400 m
+plannerAStarGrid (Navigation Toolbox): length 30.16 m, relative difference 0.39 %
+Smoothed path (window 1.0 m): length 30.54 m, max distance to the A* path 0.111 m, in free space: yes, smallest gap 0.400 m
+
+--- Test 1: nominal (L = 0.45 m) ---
+Trip time: 63.2 s (requirement E3: 600 s) -> met
+Distance driven: 30.50 m; final distance to the goal: 0.009 m
+Distance to the path: RMS 0.008 m, max 0.033 m
+Max forward acceleration: 0.300 m/s^2; max sideways: 0.240 m/s^2; max norm: 0.300 m/s^2 (a_max = 0.30)
+Max jerk: forward 0.500 m/s^3; sideways 0.500 m/s^3 (j_lim = 0.50); time above a_max: 0.00 s
+Max wheel speed: 13.85 rad/s (132.2 rpm)
+Collision with a real obstacle: no
+Smallest gap between the robot and an obstacle: 0.328 m, at (33.1 ; 17.3) m
+Max distance to the path reached at (33.1 ; 17.4) m
+
+--- Test 2: effect of L ---
+ L [m]   RMS [m]   max [m] time [s] alat [m/s2] gap [m]    TV w [rad]
+  0.30     0.536     1.377      71.4      0.240    -0.400         7.6
+  0.45     0.008     0.033      63.2      0.240     0.328         4.8
+  0.60     0.030     0.159      62.3      0.240     0.307         4.7
+  1.00     0.045     0.156      61.1      0.240     0.271         3.2
+  1.50     0.079     0.234      60.3      0.240     0.232         2.2
+
+--- Test 3a: straight line of 20 m, right wheel +1 % ---
+Radius of the unwanted turn: 50.25 m; final heading: 0.4000 rad (22.9 deg)
+Final sideways error: simulated 3.967 m, exact analytical 3.967 m, approximate e*s^2/(2b) 4.000 m
+Largest difference simulated / analytical: 3.73e-13 m; error of the approximation: 0.8 %
+
+--- Test 3b: whole trip, control on the odometry alone ---
+    e [%] end error [m] max error [m]      collision  s coll. [m]
+      0.1        0.792        0.792            yes        26.88
+      0.5        3.997        3.997            yes         9.29
+      1.0        8.048        8.048            yes         9.23
+     -1.0        7.582        7.582            yes         8.30
+
+--- Test 3c: both wheels +1 % (scale error) ---
+End error 0.192 m, max 0.192 m over 30.50 m; collision: no; smallest gap 0.300 m

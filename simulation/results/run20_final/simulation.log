@@ -1,0 +1,23 @@
+[INFO] [launch]: All log files can be found below /home/oumayma/.ros/log/2026-12-12-02-27-05-298724-oumayma-24438
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [24447]
+[INFO] [robot_state_publisher-2]: process started with pid [24448]
+[INFO] [create-3]: process started with pid [24450]
+[INFO] [parameter_bridge-4]: process started with pid [24451]
+[robot_state_publisher-2] [INFO] [1797042426.397734529] [robot_state_publisher]: Robot initialized
+[create-3] [INFO] [1797042426.419169562] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-4] [INFO] [1797042428.021651267] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797042428.026713959] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797042428.032864526] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797042428.039776623] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797042428.046036574] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797042428.052372800] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan_avant (gz.msgs.LaserScan) -> /scan_avant (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797042428.057167745] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan_arriere (gz.msgs.LaserScan) -> /scan_arriere (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797042428.062024239] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/verite_terrain (gz.msgs.Odometry) -> /verite_terrain (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797042428.066756057] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera_suivi/image (gz.msgs.Image) -> /camera_suivi/image (sensor_msgs/msg/Image)] (Lazy 0)
+[create-3] [INFO] [1797042429.587945300] [ros_gz_sim]: Waiting messages on topic [robot_description].
+[create-3] [INFO] [1797042429.602130877] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 24450]
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robot_logistique"]/link[@name="base_footprint"]/sensor[@name="lidar_arriere"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robot_logistique"]/link[@name="base_footprint"]/sensor[@name="lidar_avant"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[parameter_bridge-4] [INFO] [1797043361.661243528] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)

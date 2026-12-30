@@ -1,0 +1,57 @@
+--- Equivalent mass ---
+m = 130 kg; inertia reflected per wheel 0.0326 kg.m^2; m_eq = 141.6 kg (+8.9 %)
+
+--- Test 1: operating cases (full load, m = 130 kg, C_rr = 0.030) ---
+Speed at 1 m/s: wheel 13.33 rad/s (127.3 rpm), motor 4584 rpm
+  case                    F_roll  F_slope  F_acc  F_tot [N]  T_wheel [N.m] T_mot [mN.m]  P_wheel [W]
+  corridor, 1 m/s           38.3      0.0    0.0       38.3          1.43            49        19.1
+  acceleration, flat        38.3      0.0   42.5       80.7          3.03           104        40.4
+  ramp, 1 m/s               38.2     63.7    0.0      101.9          3.82           131        50.9
+  start on the ramp         38.2     63.7   42.5      144.4          5.41           186        72.2
+Continuous torque (ramp at 1 m/s): 131 mN.m = 98 % of the motor nominal (134 mN.m)
+Peak torque (start on the ramp): 186 mN.m = 1.39 x nominal, 11 % of the stall torque
+Current: continuous 3.24 A, peak 4.6 A (nominal 3.29 A)
+Speed possible at 24 V under the peak torque: 4422 rpm (needed 4584); margin -4 %
+Speed possible at 24 V in a steady climb: 4769 rpm; margin 4 %
+S-curve: peak torque up to 0.91 m/s, or 4171 rpm; smallest margin at the end of the profile 112 rpm
+Highest torque at which 1 m/s can still be reached at 24 V: 160 mN.m
+Gearbox: output 5.41 N.m at the peak (intermittent 11.3, continuous 7.5), input 4584 rpm (max 8000)
+Mechanical power per wheel: continuous 50.9 W, peak 72.2 W; peak electrical about 105 W
+Encoder: 1024 CPT x 4 x 36 = 147456 pulses per wheel turn, or 3.2 micrometres at the wheel
+Allowed gear ratio: 35.2 <= i <= 37.8 (chosen 36)
+
+--- Test 2: peak motor torque (start on the ramp) against C_rr and the slope [mN.m] ---
+  C_rr \ slope          5 %        8 %       10 %
+         0.015          161        210        242
+         0.030          186        234        267
+         0.060          235        283        316
+Continuous torque on the ramp at 1 m/s:    131   180   212 mN.m (nominal 134)
+Steepest slope held continuously at 1 m/s: 5.2 %
+C_rr 0.06, 5 % ramp at 1 m/s: 180 mN.m continuous (134 % of nominal, 4.73 A); slope held continuously 2.2 %
+Climbing time allowed (cold winding): 35 s from the torque ratio (134 %), 29 s from the current ratio (144 %)
+
+--- Test 3: Kendrion INTORQ BFK551-05 brake (4.0 N.m per wheel) ---
+Holding torque on the 5 % ramp at full load: 2.39 N.m per wheel; safety factor 1.67
+One brake out of two: 4.00 N.m available for 4.78 N.m needed
+Steepest slope held by both brakes: 8.4 %
+Deceleration with the brakes alone: 1.02 m/s^2 on the flat, 0.57 m/s^2 down the ramp
+
+--- Test 4: further checks ---
+Lowest voltage at the terminals: 23.5 V (start with the S-curve); steady climb at 21 V: 0.89 m/s, at 20 V: 0.84 m/s
+Efficiency 0.75: torque on the ramp 142 mN.m (106 % of nominal)
+RMS torque over the trip on the flat (63 s): 56 mN.m (42 % of nominal); extra ramp allowed: 451 m
+Grip (driving wheels at 50 % of the weight): mu >= 0.23 in traction (start on the ramp), 0.17 when braking
+Tipping over: 4.8 m/s^2 when braking downhill, 4.9 in a turn, 3.6 diagonally (worst case)
+Brake: 47 J per brake and per emergency stop (QE = 1800 J, margin x39); wheel speed 127 rpm (M_K given at 100 rpm)
+Brake: closing t1 = 27 ms (included in the 80 ms control + brake of stopping_distance.m); 80 stops/h allowed at QE
+
+--- Check: simulated start on the ramp ---
+Acceleration obtained 0.3000 m/s^2 for a target of 0.30 (difference 9.4e-15)
+--- Wheel module ---
+Output torque at 5.0 A: 5.89 N.m (GP 42 C: 11.3 N.m); with shock: 11.8 N.m (T_Kmax 25)
+Key on 12 mm: 50 MPa, 99 MPa with shock
+Key on 15 mm: 31 MPa, 62 MPa with shock
+Outer bearing: 618 N, L10 = 4.17e+09 turns (C = 9950 N)
+C_rr 0.06 on the ramp: possible acceleration 0.06 m/s^2
+Efficiency 75 %, smooth floor, on the ramp: possible acceleration 0.25 m/s^2; peak needed 5.24 A
+Brake test: 3.6 N.m at the wheel, 3.57 A at the motor (efficiency 75 %)

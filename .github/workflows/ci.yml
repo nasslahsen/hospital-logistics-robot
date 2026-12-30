@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Saved results, arm geometry and file syntax
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install numpy pillow pytest
+      # The simulation itself needs ROS 2 and Gazebo, so it is not run here.
+      - run: python -m pytest -q tests
+      - name: The website's figures match the MATLAB results
+        run: node --test tests/models.test.mjs
+      - name: Python and shell scripts parse
+        run: |
+          python -m compileall -q matlab simulation docs
+          for f in simulation/*.sh; do bash -n "$f"; done
+      - name: Robot model and worlds are valid XML
+        run: |
+          python - <<'PY'
+          import xml.dom.minidom
+          from pathlib import Path
+          package = Path("simulation/hospital_robot_sim")
+          files = [package / "package.xml", *package.glob("urdf/*.xacro"), *package.glob("worlds/*.sdf")]
+          for file in files:
+              xml.dom.minidom.parse(str(file))
+          print(len(files), "files are valid")
+          PY

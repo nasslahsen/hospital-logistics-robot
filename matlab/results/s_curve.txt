@@ -1,0 +1,18 @@
+--- Test 1: corridor D = 17.8 m, v_max = 1.0 m/s, a_max = 0.30 m/s^2, j_max = 0.50 m/s^3 ---
+S-curve:   t_j = 0.600 s, t_a = 2.733 s, t_v = 13.867 s, time T = 21.733 s
+Trapezoid: time T = 21.133 s; extra time of the S-curve: 0.600 s (+2.8 %)
+Speeding up 0 -> v_max: 3.93 s (trapezoid 3.33 s)
+Simulation: final distance 17.79822 m (error -1.78e-03 m), final speed -4.3e-14 m/s
+            max|a| = 0.3000 m/s^2, max|j| = 0.500 m/s^3, max v = 0.9999 m/s
+
+--- Test 2: effect of j_max (D = 17.8 m) ---
+  j_max [m/s^3]   time [s]  extra time [%]     speeding up [s]
+        0.25      22.33             5.7              4.53
+        0.50      21.73             2.8              3.93
+        1.00      21.43             1.4              3.63
+        2.00      21.28             0.7              3.48
+         Inf      21.13             0.0              3.33
+
+--- Test 3: short move D = 0.2 m ---
+Acceleration reached 0.292 m/s^2 (a_max 0.30), speed reached 0.171 m/s (v_max 1.0), time 2.34 s
+Simulation: final distance 0.20037 m (error 3.72e-04 m), max v = 0.1711 m/s, max|a| = 0.2925 m/s^2

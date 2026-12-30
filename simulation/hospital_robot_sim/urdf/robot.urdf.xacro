@@ -1,0 +1,279 @@
+<?xml version="1.0"?>
+<!-- Hospital logistics robot: values of the report (matlab/parameters.m).
+     Driving wheels D 150 mm, track 0.50 m, footprint 0.70 x 0.70 m, 130 kg at full load,
+     two SICK nanoScan3 lidars (275 deg) at two opposite corners, drawers opened with a badge, insulated
+     box in the bottom drawer, torso with a screen and a tablet, arm on the left.
+     The look comes from meshes/ (written by scripts/generate_robot.py); collisions, masses
+     and sensors are described here. Joint and topic names are in French, as in the recorded runs. -->
+<robot name="hospital_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Follow camera: only for the replayed film (replay.py). While navigating
+       it slowed the simulation down to 0.25-0.67 x real time (rendered on the processor);
+       without it the two lidars run in real time. -->
+  <xacro:arg name="follow_camera" default="false"/>
+
+  <xacro:property name="r_roue" value="0.075"/>
+  <!-- Radius error of the right wheel (test 3 of the report): the real wheel
+       is r (1 + e), odometry still counts with r. -->
+  <xacro:arg name="radius_error" default="0.0"/>
+  <xacro:property name="voie" value="0.50"/>
+  <xacro:property name="cote" value="0.70"/>
+  <xacro:property name="m_base" value="110.0"/>
+
+  <xacro:macro name="inertie_boite" params="m x y z">
+    <inertial><mass value="${m}"/>
+      <inertia ixx="${m*(y*y+z*z)/12}" iyy="${m*(x*x+z*z)/12}" izz="${m*(x*x+y*y)/12}" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+  </xacro:macro>
+
+  <material name="black"><color rgba="0.08 0.09 0.11 1"/></material>
+  <material name="anthracite"><color rgba="0.17 0.19 0.22 1"/></material>
+  <material name="light_grey"><color rgba="0.90 0.92 0.94 1"/></material>
+  <material name="joint_grey"><color rgba="0.56 0.60 0.64 1"/></material>
+  <material name="white"><color rgba="0.97 0.98 0.99 1"/></material>
+  <material name="teal"><color rgba="0.06 0.71 0.67 1"/></material>
+  <material name="light"><color rgba="0.49 0.95 0.92 1"/></material>
+  <material name="green"><color rgba="0.18 0.84 0.48 1"/></material>
+  <material name="screen"><color rgba="0.96 0.99 0.99 1"/></material>
+  <material name="pale_blue"><color rgba="0.81 0.89 0.91 1"/></material>
+  <material name="coral"><color rgba="1.0 0.35 0.43 1"/></material>
+
+  <!-- One mesh of the shell; z: height of the mesh frame in the link -->
+  <xacro:macro name="shell" params="file colour z:=0">
+    <visual><origin xyz="0 0 ${z}"/>
+      <geometry><mesh filename="file://$(find hospital_robot_sim)/meshes/${file}.obj"/></geometry>
+      <material name="${colour}"/></visual>
+  </xacro:macro>
+
+  <link name="base_footprint"/>
+
+  <!-- Mobile base (z = 0 at the wheel axis) -->
+  <link name="base_link">
+    <xacro:shell file="base__light_grey" colour="light_grey"/>
+    <xacro:shell file="base__light" colour="light"/>
+    <xacro:shell file="base__black" colour="black"/>
+    <collision><origin xyz="0 0 0.09"/><geometry><box size="${cote} ${cote} 0.26"/></geometry></collision>
+    <xacro:inertie_boite m="${m_base}" x="${cote}" y="${cote}" z="0.26"/>
+  </link>
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/><child link="base_link"/><origin xyz="0 0 ${r_roue}"/>
+  </joint>
+
+  <!-- Cabinet with three drawer fronts (badge). The meshes are in the robot's frame,
+       on the floor: base_link + z = -r_roue, so -0.325 m from this link. -->
+  <link name="cabinet">
+    <xacro:shell file="cabinet__anthracite" colour="anthracite" z="-0.325"/>
+    <xacro:shell file="cabinet__white" colour="white" z="-0.325"/>
+    <xacro:shell file="cabinet__light_grey" colour="light_grey" z="-0.325"/>
+    <xacro:shell file="cabinet__teal" colour="teal" z="-0.325"/>
+    <xacro:shell file="cabinet__green" colour="green" z="-0.325"/>
+    <collision><origin xyz="0 0 0.38"/><geometry><box size="0.58 0.58 0.76"/></geometry></collision>
+    <inertial><origin xyz="0 0 0.375"/><mass value="8.0"/>
+      <inertia ixx="${8*(0.6*0.6+0.6*0.6)/12}" iyy="${8*(0.56*0.56+0.6*0.6)/12}" izz="${8*(0.56*0.56+0.6*0.6)/12}" ixy="0" ixz="0" iyz="0"/></inertial>
+  </link>
+  <joint name="cabinet_joint" type="fixed">
+    <parent link="base_link"/><child link="cabinet"/><origin xyz="0 0 0.25"/>
+  </joint>
+
+  <!-- Insulated box 2-8 degC (0.48 x 0.38 x 0.33 m outside, 5.2 kg), behind the two
+       bottom fronts, which form a single drawer -->
+  <link name="insulated_box">
+    <xacro:inertie_boite m="5.2" x="0.38" y="0.48" z="0.33"/>
+  </link>
+  <joint name="insulated_box_joint" type="fixed">
+    <parent link="cabinet"/><child link="insulated_box"/><origin xyz="0 0 0.29"/>
+  </joint>
+
+  <!-- Torso: shoulders, tablet and head -->
+  <link name="torso">
+    <xacro:shell file="torso__anthracite" colour="anthracite" z="-1.085"/>
+    <xacro:shell file="torso__white" colour="white" z="-1.085"/>
+    <xacro:shell file="torso__pale_blue" colour="pale_blue" z="-1.085"/>
+    <xacro:shell file="torso__coral" colour="coral" z="-1.085"/>
+    <xacro:shell file="torso__screen" colour="screen" z="-1.085"/>
+    <xacro:shell file="torso__joint_grey" colour="joint_grey" z="-1.085"/>
+    <xacro:shell file="torso__light" colour="light" z="-1.085"/>
+    <xacro:shell file="torso__black" colour="black" z="-1.085"/>
+    <xacro:shell file="torso__teal" colour="teal" z="-1.085"/>
+    <collision><origin xyz="0 0 0.21"/><geometry><box size="0.32 0.42 0.45"/></geometry></collision>
+    <collision><origin xyz="0 0 0.615"/><geometry><box size="0.25 0.34 0.26"/></geometry></collision>
+    <inertial><origin xyz="0 0 0.25"/><mass value="4.0"/>
+      <inertia ixx="${4*(0.42*0.42+0.7*0.7)/12}" iyy="${4*(0.32*0.32+0.7*0.7)/12}" izz="${4*(0.32*0.32+0.42*0.42)/12}" ixy="0" ixz="0" iyz="0"/></inertial>
+  </link>
+  <joint name="torso_joint" type="fixed">
+    <parent link="cabinet"/><child link="torso"/><origin xyz="0 0 0.76"/>
+  </joint>
+
+  <!-- Light arm that opens doors (option in the report):
+       4 axes (yaw, shoulder, elbow, wrist), 0.48 m segments, two-finger gripper.
+       No collision: mission.py computes the movement, the door follows the gripper. -->
+  <xacro:property name="l_bras" value="0.48"/>
+  <xacro:macro name="segment" params="nom r m">
+    <link name="${nom}">
+      <xacro:shell file="${nom}__white" colour="white"/>
+      <xacro:shell file="${nom}__teal" colour="teal"/>
+      <inertial><origin xyz="${l_bras/2} 0 0"/><mass value="${m}"/>
+        <inertia ixx="${m*r*r/2}" iyy="${m*l_bras*l_bras/12}" izz="${m*l_bras*l_bras/12}" ixy="0" ixz="0" iyz="0"/></inertial>
+    </link>
+  </xacro:macro>
+  <link name="shoulder">
+    <xacro:shell file="shoulder__joint_grey" colour="joint_grey"/>
+    <xacro:shell file="shoulder__teal" colour="teal"/>
+    <xacro:inertie_boite m="1.0" x="0.12" y="0.12" z="0.09"/>
+  </link>
+  <xacro:segment nom="arm_1" r="0.035" m="1.2"/>
+  <xacro:segment nom="arm_2" r="0.030" m="0.9"/>
+  <link name="gripper">
+    <xacro:shell file="gripper__joint_grey" colour="joint_grey"/>
+    <xacro:shell file="gripper__black" colour="black"/>
+    <xacro:shell file="gripper__teal" colour="teal"/>
+    <xacro:inertie_boite m="0.4" x="0.14" y="0.10" z="0.05"/>
+  </link>
+  <joint name="bras_lacet" type="revolute">
+    <parent link="torso"/><child link="shoulder"/><origin xyz="0.14 0.272 0.28"/><axis xyz="0 0 1"/>
+    <limit lower="-3.3" upper="3.3" effort="40" velocity="2.0"/>
+  </joint>
+  <joint name="bras_epaule" type="revolute">
+    <parent link="shoulder"/><child link="arm_1"/><origin xyz="0 0 0.09"/><axis xyz="0 1 0"/>
+    <limit lower="-3.0" upper="3.0" effort="40" velocity="2.0"/>
+  </joint>
+  <joint name="bras_coude" type="revolute">
+    <parent link="arm_1"/><child link="arm_2"/><origin xyz="${l_bras} 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-3.0" upper="3.0" effort="30" velocity="2.0"/>
+  </joint>
+  <joint name="bras_poignet" type="revolute">
+    <parent link="arm_2"/><child link="gripper"/><origin xyz="${l_bras} 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-3.0" upper="3.0" effort="10" velocity="2.0"/>
+  </joint>
+  <!-- Position control of each joint (topics /bras/<name>, bridge ROS -> Gazebo);
+       starting position = arm folded on the left of the torso -->
+  <xacro:macro name="commande" params="joint sujet init">
+    <gazebo>
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>${joint}</joint_name><topic>${sujet}</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <cmd_max>3.0</cmd_max><cmd_min>-3.0</cmd_min>
+        <initial_position>${init}</initial_position>
+      </plugin>
+    </gazebo>
+  </xacro:macro>
+  <xacro:commande joint="bras_lacet" sujet="/bras/lacet" init="3.1416"/>
+  <xacro:commande joint="bras_epaule" sujet="/bras/epaule" init="0.41"/>
+  <xacro:commande joint="bras_coude" sujet="/bras/coude" init="2.64"/>
+  <xacro:commande joint="bras_poignet" sujet="/bras/poignet" init="2.165"/>
+
+  <!-- Driving wheels -->
+  <xacro:macro name="roue" params="nom y rr">
+    <link name="roue_${nom}">
+      <visual><origin rpy="${pi/2} 0 0"/><geometry><cylinder radius="${rr}" length="0.04"/></geometry><material name="black"/></visual>
+      <collision><origin rpy="${pi/2} 0 0"/><geometry><cylinder radius="${rr}" length="0.04"/></geometry></collision>
+      <inertial><mass value="1.0"/><inertia ixx="0.0015" iyy="0.0028" izz="0.0015" ixy="0" ixz="0" iyz="0"/></inertial>
+    </link>
+    <joint name="roue_${nom}_joint" type="continuous">
+      <parent link="base_link"/><child link="roue_${nom}"/>
+      <origin xyz="0 ${y} 0"/><axis xyz="0 1 0"/>
+    </joint>
+    <gazebo reference="roue_${nom}">
+      <mu1>0.9</mu1><mu2>0.9</mu2><kp>1e6</kp><kd>100</kd>
+    </gazebo>
+  </xacro:macro>
+  <xacro:roue nom="gauche" y="${voie/2}" rr="${r_roue}"/>
+  <xacro:roue nom="droite" y="${-voie/2}" rr="${r_roue * (1 + $(arg radius_error))}"/>
+
+  <!-- Caster wheels (front and rear), without friction -->
+  <xacro:macro name="folle" params="nom x">
+    <link name="folle_${nom}">
+      <visual><geometry><sphere radius="0.035"/></geometry><material name="black"/></visual>
+      <collision><geometry><sphere radius="0.035"/></geometry></collision>
+      <inertial><mass value="0.3"/><inertia ixx="0.0002" iyy="0.0002" izz="0.0002" ixy="0" ixz="0" iyz="0"/></inertial>
+    </link>
+    <joint name="folle_${nom}_joint" type="fixed">
+      <parent link="base_link"/><child link="folle_${nom}"/><origin xyz="${x} 0 ${0.035 - r_roue}"/>
+    </joint>
+    <gazebo reference="folle_${nom}"><mu1>0.0</mu1><mu2>0.0</mu2></gazebo>
+  </xacro:macro>
+  <xacro:folle nom="avant" x="0.27"/>
+  <xacro:folle nom="arriere" x="-0.27"/>
+
+  <!-- SICK nanoScan3 safety lidars: front left corner and rear right corner -->
+  <xacro:macro name="lidar" params="nom x y yaw">
+    <link name="lidar_${nom}">
+      <visual><geometry><cylinder radius="0.05" length="0.09"/></geometry><material name="black"/></visual>
+      <inertial><mass value="0.6"/><inertia ixx="0.0005" iyy="0.0005" izz="0.0005" ixy="0" ixz="0" iyz="0"/></inertial>
+    </link>
+    <joint name="lidar_${nom}_joint" type="fixed">
+      <parent link="base_link"/><child link="lidar_${nom}"/><origin xyz="${x} ${y} 0.10" rpy="0 0 ${yaw}"/>
+    </joint>
+    <gazebo reference="lidar_${nom}">
+      <sensor name="lidar_${nom}" type="gpu_lidar">
+        <topic>scan_${nom}</topic>
+        <gz_frame_id>lidar_${nom}</gz_frame_id>
+        <update_rate>10</update_rate>
+        <always_on>true</always_on>
+        <visualize>false</visualize>
+        <lidar>
+          <scan><horizontal><samples>551</samples><resolution>1</resolution>
+            <min_angle>${-275/2*pi/180}</min_angle><max_angle>${275/2*pi/180}</max_angle></horizontal></scan>
+          <range><min>0.10</min><max>10.0</max><resolution>0.01</resolution></range>
+          <noise><type>gaussian</type><mean>0</mean><stddev>0.01</stddev></noise>
+        </lidar>
+      </sensor>
+    </gazebo>
+  </xacro:macro>
+  <xacro:lidar nom="avant" x="0.31" y="0.31" yaw="${pi/4}"/>
+  <xacro:lidar nom="arriere" x="-0.31" y="-0.31" yaw="${-3*pi/4}"/>
+
+  <!-- Depth camera (RealSense D435) at the front: volume above the lidar plane -->
+  <link name="front_camera">
+    <visual><geometry><box size="0.025 0.09 0.025"/></geometry><material name="black"/></visual>
+  </link>
+  <joint name="front_camera_joint" type="fixed">
+    <parent link="cabinet"/><child link="front_camera"/><origin xyz="0.30 0 0.70" rpy="0 0.35 0"/>
+  </joint>
+
+  <!-- Follow camera (only for the film of the mission, not part of the robot) -->
+  <link name="follow_camera"/>
+  <joint name="follow_camera_joint" type="fixed">
+    <parent link="base_footprint"/><child link="follow_camera"/><origin xyz="-2.6 0 4.2" rpy="0 0.95 0"/>
+  </joint>
+  <xacro:if value="$(arg follow_camera)">
+  <gazebo reference="follow_camera">
+    <sensor name="follow_camera" type="camera">
+      <topic>camera_suivi/image</topic>
+      <update_rate>25</update_rate>
+      <always_on>true</always_on>
+      <camera><horizontal_fov>1.30</horizontal_fov>
+        <image><width>1280</width><height>720</height><format>R8G8B8</format></image>
+        <clip><near>0.1</near><far>60</far></clip></camera>
+    </sensor>
+  </gazebo>
+  </xacro:if>
+
+  <!-- Gazebo systems: differential drive, joint states, ground truth -->
+  <gazebo>
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
+      <left_joint>roue_gauche_joint</left_joint>
+      <right_joint>roue_droite_joint</right_joint>
+      <wheel_separation>${voie}</wheel_separation>
+      <wheel_radius>${r_roue}</wheel_radius>
+      <topic>cmd_vel</topic>
+      <odom_topic>odom</odom_topic>
+      <tf_topic>tf</tf_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_footprint</child_frame_id>
+      <odom_publish_frequency>50</odom_publish_frequency>
+      <max_linear_acceleration>2.0</max_linear_acceleration>
+      <max_velocity>1.2</max_velocity>
+    </plugin>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+      <topic>joint_states</topic>
+    </plugin>
+    <plugin filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher">
+      <odom_topic>verite_terrain</odom_topic>
+      <odom_frame>world</odom_frame>
+      <robot_base_frame>verite_base</robot_base_frame>
+      <odom_publish_frequency>50</odom_publish_frequency>
+      <dimensions>2</dimensions>
+      <tf_topic>verite_tf</tf_topic>
+    </plugin>
+  </gazebo>
+</robot>

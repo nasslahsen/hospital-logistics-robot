@@ -1,0 +1,32 @@
+--- Test 1: stopping distance (t_r = 150 ms: lidar 70 + control and brake 80) ---
+  v [m/s]  flat [m]    downhill [m]  protection field [m]
+     0.3        0.09          0.14                  0.24
+     1.0        0.68          1.15                  1.25
+Slow-down field (1 -> 0.3 m/s with an S-curve, 2.93 s and 1.91 m, then protection): 2.29 m (1.90 m without the jerk limit)
+Range of the nanoScan3 protection field: 3.0 m; margin at 1 m/s: 1.75 m
+Stopping time: 2.16 s at 1 m/s, 0.75 s at 0.3 m/s (downhill)
+Highest speed compatible with the 3 m range: 1.63 m/s
+
+--- Test 2: protection field at 1 m/s [m] ---
+  t_r [s] \ a [m/s^2]     0.30    0.50    0.95
+      0.10                1.87    1.20    0.73
+      0.15                1.92    1.25    0.78
+      0.25                2.02    1.35    0.88
+      0.40                2.17    1.50    1.03
+Brake torque -20 %: a = 0.42 m/s^2, protection field at 1 m/s 1.43 m
+
+--- Test 3: a single brake ---
+Deceleration: 0.61 m/s^2 on the flat, 0.159 m/s^2 downhill
+Stopping distance downhill: 3.29 m at 1 m/s, 0.33 m at 0.3 m/s
+Stopping distance on the flat: 0.12 m at 0.3 m/s, protection field 0.22 m
+
+--- Test 4: crush stroke of the bumper (stop on the flat) ---
+  v = 0.2 m/s: stroke needed 51 mm
+  v = 0.3 m/s: stroke needed 92 mm
+  v = 0.5 m/s: stroke needed 207 mm
+  v = 1.0 m/s: stroke needed 677 mm
+100 mm stroke: the bumper is enough on its own up to 0.32 m/s
+  down the ramp: up to 0.25 m/s
+
+--- Check ---
+Simulated stop: 1.1540 m in 2.158 s; formula 1.1539 m (difference 1.0e-04 m)

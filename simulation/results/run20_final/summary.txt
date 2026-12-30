@@ -1,0 +1,3 @@
+mission succeeded
+duration (simulated time) 77.1 s
+samples 1541

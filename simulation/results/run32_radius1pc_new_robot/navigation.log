@@ -1,0 +1,1096 @@
+[INFO] [launch]: All log files can be found below /home/oumayma/.ros/log/2026-12-23-14-05-28-931342-oumayma-3971
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [map_server-1]: process started with pid [3977]
+[INFO] [amcl-2]: process started with pid [3978]
+[INFO] [lifecycle_manager-3]: process started with pid [3979]
+[INFO] [controller_server-4]: process started with pid [3980]
+[INFO] [smoother_server-5]: process started with pid [3981]
+[INFO] [planner_server-6]: process started with pid [3982]
+[INFO] [route_server-7]: process started with pid [3983]
+[INFO] [behavior_server-8]: process started with pid [3984]
+[INFO] [bt_navigator-9]: process started with pid [3985]
+[INFO] [waypoint_follower-10]: process started with pid [3986]
+[INFO] [velocity_smoother-11]: process started with pid [3987]
+[INFO] [collision_monitor-12]: process started with pid [3988]
+[INFO] [opennav_docking-13]: process started with pid [3989]
+[INFO] [lifecycle_manager-14]: process started with pid [3990]
+[INFO] [map_server-15]: process started with pid [3991]
+[INFO] [costmap_filter_info_server-16]: process started with pid [3992]
+[INFO] [lifecycle_manager-17]: process started with pid [3993]
+[amcl-2] [INFO] [1798034729.484230999] [amcl]: 
+[amcl-2] 	amcl lifecycle node launched. 
+[amcl-2] 	Waiting on external lifecycle transitions to activate
+[amcl-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-2] [INFO] [1798034729.486307550] [amcl]: Creating
+[velocity_smoother-11] [INFO] [1798034729.491632378] [velocity_smoother]: 
+[velocity_smoother-11] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-11] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[costmap_filter_info_server-16] [INFO] [1798034729.495559890] [costmap_filter_info_server]: This is costmap filter info publisher
+[planner_server-6] [INFO] [1798034729.511077145] [planner_server]: 
+[planner_server-6] 	planner_server lifecycle node launched. 
+[planner_server-6] 	Waiting on external lifecycle transitions to activate
+[planner_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-5] [INFO] [1798034729.513112258] [smoother_server]: 
+[smoother_server-5] 	smoother_server lifecycle node launched. 
+[smoother_server-5] 	Waiting on external lifecycle transitions to activate
+[smoother_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-6] [INFO] [1798034729.525756994] [planner_server]: Creating
+[smoother_server-5] [INFO] [1798034729.526047292] [smoother_server]: Creating smoother server
+[lifecycle_manager-3] [INFO] [1798034729.542430256] [lifecycle_manager_localization]: Creating
+[behavior_server-8] [INFO] [1798034729.553993188] [behavior_server]: 
+[behavior_server-8] 	behavior_server lifecycle node launched. 
+[behavior_server-8] 	Waiting on external lifecycle transitions to activate
+[behavior_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-10] [INFO] [1798034729.558421495] [waypoint_follower]: 
+[waypoint_follower-10] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-10] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-4] [INFO] [1798034729.559894455] [controller_server]: 
+[controller_server-4] 	controller_server lifecycle node launched. 
+[controller_server-4] 	Waiting on external lifecycle transitions to activate
+[controller_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-10] [INFO] [1798034729.560850964] [waypoint_follower]: Creating
+[controller_server-4] [INFO] [1798034729.563706418] [controller_server]: Creating controller server
+[lifecycle_manager-3] [INFO] [1798034729.568637183] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-6] [INFO] [1798034729.583784422] [global_costmap.global_costmap]: 
+[planner_server-6] 	global_costmap lifecycle node launched. 
+[planner_server-6] 	Waiting on external lifecycle transitions to activate
+[planner_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-6] [INFO] [1798034729.586014397] [global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-14] [INFO] [1798034729.593738321] [lifecycle_manager_navigation]: Creating
+[lifecycle_manager-14] [INFO] [1798034729.611851607] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[map_server-1] [INFO] [1798034729.621950867] [map_server]: 
+[map_server-1] 	map_server lifecycle node launched. 
+[map_server-1] 	Waiting on external lifecycle transitions to activate
+[map_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-1] [INFO] [1798034729.622149889] [map_server]: Creating
+[controller_server-4] [INFO] [1798034729.627668520] [local_costmap.local_costmap]: 
+[controller_server-4] 	local_costmap lifecycle node launched. 
+[controller_server-4] 	Waiting on external lifecycle transitions to activate
+[controller_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-4] [INFO] [1798034729.628303437] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-17] [INFO] [1798034729.630994541] [lifecycle_manager_filtres]: Creating
+[lifecycle_manager-17] [INFO] [1798034729.643158857] [lifecycle_manager_filtres]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[bt_navigator-9] [INFO] [1798034729.660579242] [bt_navigator]: 
+[bt_navigator-9] 	bt_navigator lifecycle node launched. 
+[bt_navigator-9] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-9] [INFO] [1798034729.663831214] [bt_navigator]: Creating
+[opennav_docking-13] [INFO] [1798034729.666180334] [docking_server]: 
+[opennav_docking-13] 	docking_server lifecycle node launched. 
+[opennav_docking-13] 	Waiting on external lifecycle transitions to activate
+[opennav_docking-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[opennav_docking-13] [INFO] [1798034729.667016038] [docking_server]: Creating docking_server
+[costmap_filter_info_server-16] [INFO] [1798034729.673978977] [costmap_filter_info_server]: 
+[costmap_filter_info_server-16] 	costmap_filter_info_server lifecycle node launched. 
+[costmap_filter_info_server-16] 	Waiting on external lifecycle transitions to activate
+[costmap_filter_info_server-16] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-12] [INFO] [1798034729.674302658] [collision_monitor]: 
+[collision_monitor-12] 	collision_monitor lifecycle node launched. 
+[collision_monitor-12] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-17] [INFO] [1798034729.675879488] [lifecycle_manager_filtres]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-17] [INFO] [1798034729.676049936] [lifecycle_manager_filtres]: [34m[1mConfiguring filter_mask_server[0m[0m
+[map_server-15] [INFO] [1798034729.677266517] [filter_mask_server]: 
+[map_server-15] 	filter_mask_server lifecycle node launched. 
+[map_server-15] 	Waiting on external lifecycle transitions to activate
+[map_server-15] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-15] [INFO] [1798034729.677420658] [filter_mask_server]: Creating
+[map_server-15] [INFO] [1798034729.678630988] [filter_mask_server]: Configuring
+[map_server-15] [INFO] [1798034729.678714777] [map_io]: Loading yaml file: /home/oumayma/ros2_ws/install/robot_logistique_sim/share/robot_logistique_sim/maps/zones_vitesse.yaml
+[route_server-7] [INFO] [1798034729.679229891] [route_server]: 
+[route_server-7] 	route_server lifecycle node launched. 
+[route_server-7] 	Waiting on external lifecycle transitions to activate
+[route_server-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-15] [INFO] [1798034729.684479706] [map_io]: resolution: 0.1
+[map_server-15] [INFO] [1798034729.684534852] [map_io]: origin[0]: 0
+[map_server-15] [INFO] [1798034729.684540671] [map_io]: origin[1]: 0
+[map_server-15] [INFO] [1798034729.684623938] [map_io]: origin[2]: 0
+[map_server-15] [INFO] [1798034729.684632767] [map_io]: free_thresh: 0
+[map_server-15] [INFO] [1798034729.684638286] [map_io]: occupied_thresh: 1
+[map_server-15] [INFO] [1798034729.684643554] [map_io]: mode: scale
+[map_server-15] [INFO] [1798034729.684647693] [map_io]: negate: 0
+[map_server-15] [INFO] [1798034729.685453751] [map_io]: Loading image_file: /home/oumayma/ros2_ws/install/robot_logistique_sim/share/robot_logistique_sim/maps/zones_vitesse_nav.pgm
+[map_server-15] [INFO] [1798034729.714329322] [map_io]: Read map /home/oumayma/ros2_ws/install/robot_logistique_sim/share/robot_logistique_sim/maps/zones_vitesse_nav.pgm: 549 X 282 map @ 0.1 m/cell
+[lifecycle_manager-3] [INFO] [1798034729.737923299] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-3] [INFO] [1798034729.737992400] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[map_server-1] [INFO] [1798034729.738474352] [map_server]: Configuring
+[map_server-1] [INFO] [1798034729.738531547] [map_io]: Loading yaml file: /home/oumayma/ros2_ws/install/robot_logistique_sim/share/robot_logistique_sim/maps/kenitra.yaml
+[map_server-1] [INFO] [1798034729.744710462] [map_io]: resolution: 0.1
+[map_server-1] [INFO] [1798034729.744776837] [map_io]: origin[0]: 0
+[map_server-1] [INFO] [1798034729.744780980] [map_io]: origin[1]: 0
+[map_server-1] [INFO] [1798034729.744789290] [map_io]: origin[2]: 0
+[map_server-1] [INFO] [1798034729.744792825] [map_io]: free_thresh: 0.25
+[map_server-1] [INFO] [1798034729.744795564] [map_io]: occupied_thresh: 0.65
+[map_server-1] [INFO] [1798034729.744798997] [map_io]: mode: trinary
+[map_server-1] [INFO] [1798034729.744801823] [map_io]: negate: 0
+[map_server-1] [INFO] [1798034729.744976879] [map_io]: Loading image_file: /home/oumayma/ros2_ws/install/robot_logistique_sim/share/robot_logistique_sim/maps/kenitra.pgm
+[map_server-1] [INFO] [1798034729.767126932] [map_io]: Read map /home/oumayma/ros2_ws/install/robot_logistique_sim/share/robot_logistique_sim/maps/kenitra.pgm: 549 X 282 map @ 0.1 m/cell
+[lifecycle_manager-3] [INFO] [1798034729.776614477] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[amcl-2] [INFO] [1798034729.777224095] [amcl]: Configuring
+[amcl-2] [INFO] [1798034729.777330537] [amcl]: initTransforms
+[amcl-2] [INFO] [1798034729.791429755] [amcl]: initPubSub
+[amcl-2] [INFO] [1798034729.805786290] [amcl]: Subscribed to map topic.
+[lifecycle_manager-3] [INFO] [1798034729.813919671] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[map_server-1] [INFO] [1798034729.814291641] [map_server]: Activating
+[map_server-1] [INFO] [1798034729.814922265] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-2] [INFO] [1798034729.815294578] [amcl]: Received a 549 X 282 map @ 0.100 m/pix
+[map_server-15] [WARN] [1798034729.830464997] [filter_mask_server.rclcpp]: failed to send response to /filter_mask_server/change_state (timeout): client will not receive response, at ./src/rmw_response.cpp:153, at ./src/rcl/service.c:400
+[lifecycle_manager-3] [INFO] [1798034729.924993013] [lifecycle_manager_localization]: Server map_server connected with bond.
+[lifecycle_manager-3] [INFO] [1798034729.925051812] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[amcl-2] [INFO] [1798034729.925298651] [amcl]: Activating
+[amcl-2] [INFO] [1798034729.925324087] [amcl]: initialPoseReceived
+[amcl-2] [INFO] [1798034729.925391573] [amcl]: Setting pose (1.316000): 27.550 24.850 -1.571
+[amcl-2] [INFO] [1798034729.925738858] [amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-3] [INFO] [1798034730.032049568] [lifecycle_manager_localization]: Server amcl connected with bond.
+[lifecycle_manager-3] [INFO] [1798034730.032100619] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-3] [INFO] [1798034730.032106884] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[amcl-2] [INFO] [1798034730.270914730] [amcl]: createLaserObject
+[lifecycle_manager-14] [INFO] [1798034730.649211510] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-14] [INFO] [1798034730.649260212] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-4] [INFO] [1798034730.649571991] [controller_server]: Configuring controller interface
+[controller_server-4] [INFO] [1798034730.649588475] [controller_server]: getting progress checker plugins..
+[controller_server-4] [INFO] [1798034730.649987994] [controller_server]: getting goal checker plugins..
+[controller_server-4] [INFO] [1798034730.650352186] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-4] [INFO] [1798034730.650417940] [local_costmap.local_costmap]: Configuring
+[controller_server-4] [INFO] [1798034730.661549764] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-4] [INFO] [1798034730.672495346] [local_costmap.local_costmap]: Subscribed to Topics: scan_avant scan_arriere
+[controller_server-4] [INFO] [1798034730.685272881] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-4] [INFO] [1798034730.685317880] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-4] [INFO] [1798034730.686117178] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-4] [INFO] [1798034730.686148931] [local_costmap.local_costmap]: Using costmap filter "speed_filter"
+[controller_server-4] [INFO] [1798034730.692563179] [local_costmap.local_costmap]: Initialized costmap filter "speed_filter"
+[controller_server-4] [INFO] [1798034730.725698928] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-4] [INFO] [1798034730.726443834] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-4] [INFO] [1798034730.727740031] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-4] [INFO] [1798034730.728937772] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-4] [INFO] [1798034730.730960597] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-4] [INFO] [1798034730.745408796] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-14] [INFO] [1798034730.762192411] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-5] [INFO] [1798034730.762501195] [smoother_server]: Configuring smoother server
+[smoother_server-5] [INFO] [1798034730.780538880] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-5] [INFO] [1798034730.782499890] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-14] [INFO] [1798034730.793547811] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-6] [INFO] [1798034730.793886002] [planner_server]: Configuring
+[planner_server-6] [INFO] [1798034730.793910481] [global_costmap.global_costmap]: Configuring
+[planner_server-6] [INFO] [1798034730.805803614] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-6] [INFO] [1798034730.810245192] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-6] [INFO] [1798034730.812345792] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-6] [INFO] [1798034730.812381837] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-6] [INFO] [1798034730.813805606] [global_costmap.global_costmap]: Subscribed to Topics: scan_avant scan_arriere
+[planner_server-6] [INFO] [1798034730.828811852] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-6] [INFO] [1798034730.828855596] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-6] [INFO] [1798034730.831227707] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-6] [INFO] [1798034730.864770838] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 549 X 282 at 0.100000 m/pix
+[planner_server-6] [INFO] [1798034730.884884774] [planner_server]: Created global planner plugin GridBased of type nav2_smac_planner::SmacPlanner2D
+[planner_server-6] [INFO] [1798034730.884956390] [planner_server]: Configuring GridBased of type SmacPlanner2D
+[planner_server-6] [INFO] [1798034730.891031638] [planner_server]: Configured plugin GridBased of type SmacPlanner2D with tolerance 0.30, maximum iterations 1000000, max on approach iterations 1000, and not allowing unknown traversal.
+[planner_server-6] [INFO] [1798034730.891091860] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-14] [INFO] [1798034730.908482400] [lifecycle_manager_navigation]: [34m[1mConfiguring route_server[0m[0m
+[route_server-7] [INFO] [1798034730.908761736] [route_server]: Configuring
+[route_server-7] [INFO] [1798034730.954474014] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[route_server-7] [INFO] [1798034730.954521409] [route_server]: Configuring geojson graph file loader
+[route_server-7] [INFO] [1798034730.954527769] [route_server]: No graph file provided to load yet.
+[route_server-7] [INFO] [1798034730.957867220] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[route_server-7] [INFO] [1798034730.957915271] [route_server]: Configuring distance scorer.
+[route_server-7] [INFO] [1798034730.958834627] [route_server]: Created edge cost function plugin CostmapScorer of type nav2_route::CostmapScorer
+[route_server-7] [INFO] [1798034730.958869022] [route_server]: Configuring costmap scorer.
+[route_server-7] [INFO] [1798034730.963707670] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[route_server-7] [INFO] [1798034730.963767746] [route_server]: Configuring Adjust speed limit operation.
+[route_server-7] [INFO] [1798034730.966193581] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[route_server-7] [INFO] [1798034730.966230986] [route_server]: Configuring Rerouting service operation.
+[route_server-7] [INFO] [1798034730.968666799] [route_server]: Created route operation CollisionMonitor of type nav2_route::CollisionMonitor
+[route_server-7] [INFO] [1798034730.969003084] [route_server]: Using costmap topic: local_costmap/costmap_raw instead of server costmap topic: global_costmap/costmap_raw for CollisionMonitor.
+[lifecycle_manager-14] [INFO] [1798034730.976627936] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-8] [INFO] [1798034730.976975274] [behavior_server]: Configuring
+[behavior_server-8] [INFO] [1798034730.984168904] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-8] [INFO] [1798034730.986599023] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-8] [INFO] [1798034730.988972710] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-8] [INFO] [1798034730.991094470] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[behavior_server-8] [INFO] [1798034730.995259206] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-8] [INFO] [1798034731.006005876] [behavior_server]: Configuring spin
+[behavior_server-8] [INFO] [1798034731.017867322] [behavior_server]: Configuring backup
+[behavior_server-8] [INFO] [1798034731.027925533] [behavior_server]: Configuring drive_on_heading
+[behavior_server-8] [INFO] [1798034731.037343431] [behavior_server]: Configuring assisted_teleop
+[behavior_server-8] [INFO] [1798034731.050821852] [behavior_server]: Configuring wait
+[lifecycle_manager-14] [INFO] [1798034731.059762588] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-11] [INFO] [1798034731.060084241] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-14] [INFO] [1798034731.068233437] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-12] [INFO] [1798034731.068570902] [collision_monitor]: Configuring
+[collision_monitor-12] [INFO] [1798034731.080123233] [collision_monitor]: [scan_avant]: Creating Scan
+[collision_monitor-12] [INFO] [1798034731.083234575] [collision_monitor]: [scan_arriere]: Creating Scan
+[collision_monitor-12] [INFO] [1798034731.086000012] [collision_monitor]: [ZoneArret]: Creating Polygon
+[lifecycle_manager-14] [INFO] [1798034731.104419211] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-9] [INFO] [1798034731.104756250] [bt_navigator]: Configuring
+[bt_navigator-9] [INFO] [1798034731.113764494] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-9] [INFO] [1798034731.295589157] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[lifecycle_manager-14] [INFO] [1798034731.368960307] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-10] [INFO] [1798034731.369512502] [waypoint_follower]: Configuring
+[waypoint_follower-10] [INFO] [1798034731.432115583] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-14] [INFO] [1798034731.434687798] [lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[opennav_docking-13] [INFO] [1798034731.435327965] [docking_server]: Configuring docking_server
+[opennav_docking-13] [INFO] [1798034731.435439006] [docking_server]: Controller frequency set to 50.0000Hz
+[opennav_docking-13] [INFO] [1798034731.517667081] [docking_server]: Created charging dock plugin simple_charging_dock of type opennav_docking::SimpleChargingDock
+[opennav_docking-13] [WARN] [1798034731.541803030] [docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[opennav_docking-13] [INFO] [1798034731.541928266] [docking_server]: Docking Server has 1 dock types and 0 dock instances available.
+[lifecycle_manager-14] [INFO] [1798034731.547449831] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-4] [INFO] [1798034731.547983449] [controller_server]: Activating
+[controller_server-4] [INFO] [1798034731.548032388] [local_costmap.local_costmap]: Activating
+[controller_server-4] [INFO] [1798034731.548040886] [local_costmap.local_costmap]: Checking transform
+[controller_server-4] [INFO] [1798034731.548088100] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[controller_server-4] [INFO] [1798034732.048235427] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[controller_server-4] [INFO] [1798034732.548434951] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[controller_server-4] [INFO] [1798034733.049071860] [local_costmap.local_costmap]: start
+[controller_server-4] [INFO] [1798034733.061465064] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[controller_server-4] [WARN] [1798034733.251495940] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034733.274666968] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-4] [INFO] [1798034733.274797002] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1798034733.397700988] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-14] [INFO] [1798034733.397824671] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-5] [INFO] [1798034733.398795926] [smoother_server]: Activating
+[smoother_server-5] [INFO] [1798034733.398883101] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1798034733.520338348] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-14] [INFO] [1798034733.520616963] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-6] [INFO] [1798034733.522134390] [planner_server]: Activating
+[planner_server-6] [INFO] [1798034733.522332459] [global_costmap.global_costmap]: Activating
+[planner_server-6] [INFO] [1798034733.522372257] [global_costmap.global_costmap]: Checking transform
+[planner_server-6] [INFO] [1798034733.522804402] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 2.560000 but the earliest data is at time 2.700000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] [INFO] [1798034734.025214205] [global_costmap.global_costmap]: start
+[planner_server-6] [INFO] [1798034735.096873138] [planner_server]: Activating plugin GridBased of type SmacPlanner2D
+[planner_server-6] [INFO] [1798034735.103061835] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1798034735.220252729] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-14] [INFO] [1798034735.220461156] [lifecycle_manager_navigation]: [34m[1mActivating route_server[0m[0m
+[route_server-7] [INFO] [1798034735.221243158] [route_server]: Activating
+[route_server-7] [INFO] [1798034735.221372521] [route_server]: Creating bond (route_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1798034735.330410089] [lifecycle_manager_navigation]: Server route_server connected with bond.
+[lifecycle_manager-14] [INFO] [1798034735.330716667] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-8] [INFO] [1798034735.333275054] [behavior_server]: Activating
+[behavior_server-8] [INFO] [1798034735.333396604] [behavior_server]: Activating spin
+[behavior_server-8] [INFO] [1798034735.333446948] [behavior_server]: Activating backup
+[behavior_server-8] [INFO] [1798034735.333485515] [behavior_server]: Activating drive_on_heading
+[behavior_server-8] [INFO] [1798034735.333518293] [behavior_server]: Activating assisted_teleop
+[behavior_server-8] [INFO] [1798034735.333550734] [behavior_server]: Activating wait
+[behavior_server-8] [INFO] [1798034735.333615720] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1798034735.464544362] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-14] [INFO] [1798034735.464599123] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-11] [INFO] [1798034735.464937237] [velocity_smoother]: Activating
+[velocity_smoother-11] [INFO] [1798034735.464986886] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1798034735.573474075] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-14] [INFO] [1798034735.573860642] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-12] [INFO] [1798034735.577116186] [collision_monitor]: Activating
+[collision_monitor-12] [INFO] [1798034735.577588572] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1798034735.716111615] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-14] [INFO] [1798034735.716252497] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-9] [INFO] [1798034735.716934128] [bt_navigator]: Activating
+[bt_navigator-9] [INFO] [1798034735.937697714] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1798034736.047471639] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-14] [INFO] [1798034736.047612165] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-10] [INFO] [1798034736.049654718] [waypoint_follower]: Activating
+[waypoint_follower-10] [INFO] [1798034736.049907946] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1798034736.171775433] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-14] [INFO] [1798034736.171827223] [lifecycle_manager_navigation]: [34m[1mActivating docking_server[0m[0m
+[opennav_docking-13] [INFO] [1798034736.172158615] [docking_server]: Activating docking_server
+[opennav_docking-13] [INFO] [1798034736.187328085] [docking_server]: Creating bond (docking_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1798034736.297616741] [lifecycle_manager_navigation]: Server docking_server connected with bond.
+[lifecycle_manager-14] [INFO] [1798034736.297666579] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-14] [INFO] [1798034736.297674655] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-4] [WARN] [1798034739.049649543] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034744.849861511] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034752.498914733] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034758.297749280] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034764.096956606] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034769.899482950] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034775.696912413] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034783.301906995] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034789.098584658] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034794.901233807] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034800.698571014] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034806.498587189] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034812.299640125] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034819.895218202] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034825.697524935] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034831.495400169] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034837.296504614] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034843.096169665] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034850.714206029] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034857.114555468] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034863.317992791] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034869.314407717] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[amcl-2] [INFO] [1798034871.033975871] [amcl]: initialPoseReceived
+[amcl-2] [WARN] [1798034871.034381721] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 47.744000 but the latest data is at time 47.740000, when looking up transform from frame [base_footprint] to frame [odom])
+[amcl-2] [INFO] [1798034871.034448757] [amcl]: Setting pose (47.744000): 27.550 24.850 -1.571
+[bt_navigator-9] [INFO] [1798034875.038079814] [bt_navigator]: Begin navigating from current location (27.55, 24.85) to (40.00, 7.11)
+[controller_server-4] [INFO] [1798034875.070829478] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [WARN] [1798034875.070954133] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-4] [WARN] [1798034875.070972818] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-4] [WARN] [1798034875.114031955] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034876.121284015] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034877.171415203] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034878.221238507] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034879.271308730] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034880.271170946] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034880.914872849] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034881.321366930] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034884.207324971] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034885.257315781] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034886.307324169] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034887.307298458] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034888.357328770] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034888.650833400] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034889.407342651] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034890.407310647] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034891.457369633] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034892.507307820] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034893.507302099] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034894.450196279] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034894.557306764] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034895.607349803] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034896.607387837] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034897.659011475] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034898.707468992] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034899.707240835] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034900.250282058] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034900.707342237] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034901.757487995] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034902.807388832] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034903.807264903] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034904.857298488] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034905.857263569] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034906.050031256] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034906.857425346] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034907.907407339] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034908.957291867] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034910.007293545] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034911.007511162] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034911.853128844] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034912.057333497] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034913.057261243] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034914.107294710] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034915.107466246] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034916.157250149] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034918.216573442] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034919.266660988] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034919.409636466] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034920.266689917] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034921.316890887] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034922.316560810] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034923.366805834] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034924.366607539] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034925.210025035] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034925.416702117] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034926.416561149] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034927.466597547] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034928.466559465] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034929.516713867] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034930.516584428] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034931.012789509] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034931.566655723] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034932.566646798] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034933.616545372] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034934.616556039] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034935.666602148] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034936.666600899] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034937.009441113] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034937.716883127] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034938.716952403] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034939.766832697] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034940.766536081] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034941.766539851] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034942.809577609] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034942.816647569] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034943.817022111] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034944.866667643] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034945.866538596] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034946.916667652] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034947.916574104] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034948.610612410] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034948.966773257] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034949.966711605] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034952.237105230] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034953.287075333] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034954.287095176] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034955.337083639] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034956.180758067] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034956.337451432] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034957.387103005] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034958.387186846] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034959.437645087] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034960.437305125] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034961.437089787] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798034961.980510807] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798034962.487105331] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034963.487537181] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034964.537136733] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798034964.637975491] [controller_server]: Reached the goal!
+[bt_navigator-9] [INFO] [1798034964.665562536] [bt_navigator]: Goal succeeded
+[controller_server-4] [WARN] [1798034967.782044868] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034973.580049820] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034979.379761877] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[collision_monitor-12] [INFO] [1798034982.438822112] [collision_monitor]: Robot to stop due to ZoneArret polygon
+[controller_server-4] [WARN] [1798034986.951665316] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034992.753612904] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798034998.554027687] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035004.352426729] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035010.152556711] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035015.952224284] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035023.524782300] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035030.125885972] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035037.125395547] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035042.928380022] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035048.727052384] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035056.298047266] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035062.097998666] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035067.900780297] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035073.699659268] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035079.498036852] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035085.300722449] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035085.459036073] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035085.479259443] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[planner_server-6] [INFO] [1798035085.497726343] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[bt_navigator-9] [INFO] [1798035086.509991095] [bt_navigator]: Begin navigating from current location (40.16, 5.66) to (40.05, 2.15)
+[controller_server-4] [INFO] [1798035088.320214600] [controller_server]: Received a goal, begin computing control effort.
+[collision_monitor-12] [INFO] [1798035088.350692280] [collision_monitor]: Robot to continue normal operation
+[controller_server-4] [INFO] [1798035089.372621917] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035090.423095288] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035091.422531664] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035092.422531042] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035092.874903137] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035093.472490684] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035094.522938127] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035095.522578018] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035096.572615971] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035097.572578267] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035098.572576833] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035098.672311908] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035099.622966165] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035100.622613868] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035101.672712599] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035102.672616854] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035103.722747148] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035104.475835904] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035104.722581509] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035105.722973086] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035106.772776803] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035107.772544915] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035108.823237308] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035109.822695556] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035110.272272879] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035110.872488774] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035111.872513384] [controller_server]: Passing new path to controller.
+[collision_monitor-12] [INFO] [1798035112.638337441] [collision_monitor]: Robot to stop due to ZoneArret polygon
+[controller_server-4] [INFO] [1798035112.922603531] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035113.922567941] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035114.922545883] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035115.972491283] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035116.072221138] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035117.022744360] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035118.022823426] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035119.022525999] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035120.072616774] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035122.347048258] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035123.397036814] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035123.646735415] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035124.397352038] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035125.447030281] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035126.446815854] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035127.497226882] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035128.496998796] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035129.450602326] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035129.496920693] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035130.496900859] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035131.546950446] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035132.547201512] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035133.596868352] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035134.598492806] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035135.246573581] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035135.646903675] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035136.647057338] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035137.696876544] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035138.696851070] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035139.696905871] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035140.746863269] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035141.048878710] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [ERROR] [1798035141.147238736] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035141.147461238] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1798035141.159982422] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035141.165214234] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[controller_server-4] [INFO] [1798035141.172117676] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [WARN] [1798035141.252684696] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 35.7143 Hz.
+[controller_server-4] [INFO] [1798035141.753084108] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035142.802892189] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035143.802933691] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035144.802839154] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035145.853201321] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035146.846603214] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035146.852895936] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035147.903003808] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035148.902883243] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035149.953018693] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035150.952908645] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035152.003361525] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035153.062766392] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035153.649947649] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035154.052972133] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035156.426537763] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035157.486211149] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035158.478187118] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035159.528432889] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035160.576441408] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035161.576445942] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035162.422040071] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035162.626462822] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035163.626717468] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035164.676450217] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035165.676417880] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035166.726512247] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035167.726438940] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035168.220864727] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035168.776485241] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035169.776457555] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035170.776506197] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035171.826554969] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035172.826453716] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035173.876797492] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035173.878616159] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035173.878997968] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1798035173.911443648] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035173.932766781] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[planner_server-6] [INFO] [1798035173.949106492] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-4] [WARN] [1798035174.020041010] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[planner_server-6] [WARN] [1798035174.422606914] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 6.0976 Hz
+[controller_server-4] [INFO] [1798035174.439169614] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [INFO] [1798035175.489335641] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035176.489355255] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035177.539564320] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035178.539408532] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035179.589639448] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035179.821593101] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035180.589580899] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035181.639320902] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035182.639649951] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035183.639793008] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035184.689514353] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035185.621272022] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035185.689340642] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035186.739623562] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035187.739469748] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035190.435528624] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035191.435598700] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035192.485619809] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035193.217479360] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035193.485611674] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035194.535442553] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035195.535450006] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035196.585606995] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035197.585458906] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035198.635467692] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035199.016305372] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035199.635483775] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035200.685827452] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035201.685576042] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035202.735470239] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035203.735588851] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035204.785469094] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035204.816265861] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [ERROR] [1798035204.835484988] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035204.835618738] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1798035204.854593993] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035204.858932284] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[controller_server-4] [INFO] [1798035204.867088647] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [WARN] [1798035205.018565635] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 19.2308 Hz.
+[controller_server-4] [INFO] [1798035205.768773549] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035206.819104786] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035207.818906089] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035208.868841657] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035209.868887854] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035210.616593663] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035210.918805096] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035211.918981588] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035212.968832168] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035213.969161162] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035214.968931442] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035216.019174728] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035216.418438536] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035217.018810454] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035218.068960552] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035219.068785070] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035220.118812798] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035221.119086067] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035222.168943445] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035222.217468535] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035224.488681262] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035225.538355434] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035226.538494146] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035227.588414913] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035228.588426313] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035229.638332164] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035229.836134390] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035230.638303931] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035231.688319654] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035232.688602175] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035233.738423603] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035234.738360296] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035235.438656430] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035235.439146506] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-8] [INFO] [1798035235.462878665] [behavior_server]: Running spin
+[behavior_server-8] [INFO] [1798035235.466171297] [behavior_server]: Turning 1.57 for spin behavior.
+[controller_server-4] [WARN] [1798035235.637756732] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035241.438521867] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035247.236866301] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035253.038635358] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035260.694083273] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[behavior_server-8] [WARN] [1798035265.924948211] [behavior_server]: Exceeded time allowance before reaching the Spin goal - Exiting Spin
+[behavior_server-8] [WARN] [1798035265.925216994] [behavior_server]: spin failed
+[behavior_server-8] [WARN] [1798035265.925374855] [behavior_server]: [spin] [ActionServer] Aborting handle.
+[behavior_server-8] [INFO] [1798035265.945450871] [behavior_server]: Running wait
+[controller_server-4] [WARN] [1798035266.496618847] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035272.293992869] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035278.097118516] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[behavior_server-8] [INFO] [1798035280.246060525] [behavior_server]: wait completed successfully
+[controller_server-4] [INFO] [1798035280.282663709] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [INFO] [1798035281.332828016] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035282.332866560] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035283.383047333] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035283.894376384] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035284.383000796] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035285.432894274] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035286.432909863] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035287.482906915] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035288.482950326] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035289.533239397] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035289.694031407] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035290.532824010] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035292.939181150] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035293.939292137] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035294.989322300] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035295.989338324] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035297.039234422] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035297.551092075] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035298.039193131] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035299.089109420] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035300.089135833] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035301.139473092] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035302.139182359] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035303.189290509] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035303.351420149] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035304.189284687] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035305.189141218] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035306.239178992] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035307.289188184] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035308.289234720] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035309.152872147] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035309.289139763] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035310.339337182] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035310.939727268] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035310.941332363] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1798035310.959540425] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035310.968954860] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[controller_server-4] [INFO] [1798035310.980685592] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [WARN] [1798035311.161827068] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 15.6250 Hz.
+[controller_server-4] [INFO] [1798035311.362099573] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035312.362234659] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035313.412208021] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035314.411996151] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035314.950402669] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035315.462121621] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035316.462142800] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035317.512036788] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035318.512025072] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035319.562023091] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035320.562075239] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035320.751912202] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035321.562014058] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035322.612004513] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035323.612162114] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035324.612125633] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035326.985204650] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035327.985204855] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035328.375577501] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035328.985551960] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035330.035180772] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035331.085317589] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035332.085300664] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035333.135209559] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035334.135428175] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035334.173526416] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035335.185454801] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035336.185257084] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035337.235274148] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035338.235207152] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035339.285220062] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035339.974932492] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035340.285185474] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035341.335188654] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035341.585419329] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035341.585779112] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-8] [INFO] [1798035341.604211651] [behavior_server]: Running backup
+[controller_server-4] [WARN] [1798035345.773607184] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035351.574701531] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035357.373750666] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035364.917818230] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035370.720654466] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[behavior_server-8] [WARN] [1798035371.948832752] [behavior_server]: Exceeded time allowance before reaching the DriveOnHeading goal - Exiting DriveOnHeading
+[behavior_server-8] [WARN] [1798035371.948941443] [behavior_server]: backup failed
+[behavior_server-8] [WARN] [1798035371.948972099] [behavior_server]: [backup] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1798035371.966150539] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035371.975973581] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[planner_server-6] [INFO] [1798035371.992351296] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-6] [WARN] [1798035372.520187757] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 5.4348 Hz
+[controller_server-4] [INFO] [1798035372.536486897] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [INFO] [1798035373.586671799] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035374.586815576] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035375.636671956] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035376.519734717] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035376.636873030] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035377.686964531] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035378.687318189] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035379.686710421] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035380.736803639] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035381.737088712] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035382.317567033] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035382.786692871] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035383.787116957] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035384.786701752] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035385.836649730] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035386.836719905] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035387.836694795] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035388.117560553] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035388.886928020] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035389.886765829] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035390.936703700] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035391.936650116] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035392.986779393] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035394.899957915] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035395.581602787] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035395.899768778] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035396.949825111] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035397.950104604] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035398.999942939] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035400.000267072] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035401.049874760] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035401.382574279] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035402.049823900] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035402.799920353] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035402.800054106] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1798035402.819774210] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035402.823503252] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[controller_server-4] [INFO] [1798035402.827531082] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [WARN] [1798035402.988153121] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 17.8571 Hz.
+[controller_server-4] [INFO] [1798035403.088338008] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035404.088264547] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035405.138401197] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035406.138460975] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035407.138316316] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035407.181286899] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035408.188657248] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035409.188370283] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035410.238316853] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035411.238359325] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035412.288427806] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035412.981341106] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035413.288512918] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035414.288397029] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035415.338359467] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035416.338374546] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035417.388298279] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035418.388310762] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035418.781158880] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035419.438315584] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035420.438355580] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035421.438386925] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035422.488392742] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035423.488383057] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035424.538568023] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035424.583197186] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035425.538597701] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035426.538680857] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035428.944007648] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035429.994127167] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035430.993976338] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035432.043939403] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035432.188236317] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035433.043939532] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035433.394371419] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035433.395085477] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-8] [INFO] [1798035433.419825401] [behavior_server]: Running spin
+[behavior_server-8] [INFO] [1798035433.420466929] [behavior_server]: Turning 1.57 for spin behavior.
+[controller_server-4] [WARN] [1798035437.986362620] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035443.786297706] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035449.586452002] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035455.588056689] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035465.843369436] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[behavior_server-8] [WARN] [1798035467.475048190] [behavior_server]: Exceeded time allowance before reaching the Spin goal - Exiting Spin
+[behavior_server-8] [WARN] [1798035467.478881039] [behavior_server]: spin failed
+[behavior_server-8] [WARN] [1798035467.478932513] [behavior_server]: [spin] [ActionServer] Aborting handle.
+[behavior_server-8] [INFO] [1798035467.496368108] [behavior_server]: Running wait
+[controller_server-4] [WARN] [1798035473.445349053] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035479.841511437] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[behavior_server-8] [INFO] [1798035483.697114074] [behavior_server]: wait completed successfully
+[controller_server-4] [INFO] [1798035483.830396052] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [INFO] [1798035484.881113902] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035485.880984567] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035486.240886056] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035486.933055089] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035487.996433362] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is inf Hz.
+[controller_server-4] [INFO] [1798035488.004736921] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035489.054825959] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035490.055610968] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035491.104899300] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035492.105272102] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035493.040761992] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035493.154872595] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035494.155062648] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035495.154909390] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035497.170295101] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035498.223671457] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035499.226949436] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035500.219694838] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is inf Hz.
+[controller_server-4] [INFO] [1798035500.280025198] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035501.320412472] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035501.455310927] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035502.370611939] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035503.369991318] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035504.420268397] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035505.420121149] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035506.470028159] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035507.256570598] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035507.470023032] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035508.470539233] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035509.519933292] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035510.519935821] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035511.570075490] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035512.569969019] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035513.055712182] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035513.569868777] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035514.620546297] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035515.619914653] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035516.220066818] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035516.220205650] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1798035516.232404346] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035516.258168280] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[controller_server-4] [INFO] [1798035516.291422113] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [INFO] [1798035516.643495260] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035517.692506624] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035518.692440558] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035518.855108704] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035519.692324785] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035520.742554267] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035521.742631014] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035522.792362159] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035523.792441443] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035524.654589497] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035524.842319017] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035525.842291372] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035526.892706022] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035527.892342857] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035528.942637725] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035531.220109723] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035532.220010261] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035532.282473679] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035533.269978493] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035534.273220861] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035535.270492973] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035536.320193112] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035537.319930097] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035538.082199999] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035538.369997059] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035539.370423068] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035540.419916818] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035541.419924413] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035542.419922268] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035543.469931621] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035543.883650585] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035544.469915471] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035545.520185799] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035546.519931105] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035546.719969810] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035546.720141527] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-8] [INFO] [1798035546.740858662] [behavior_server]: Running backup
+[controller_server-4] [WARN] [1798035549.683164492] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035555.482951677] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035561.282130511] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035568.920337822] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035574.718732815] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[behavior_server-8] [WARN] [1798035577.178624832] [behavior_server]: Exceeded time allowance before reaching the DriveOnHeading goal - Exiting DriveOnHeading
+[behavior_server-8] [WARN] [1798035577.180042958] [behavior_server]: backup failed
+[behavior_server-8] [WARN] [1798035577.180283312] [behavior_server]: [backup] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1798035577.197793654] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035577.221480625] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[planner_server-6] [INFO] [1798035577.239988123] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-4] [INFO] [1798035577.327362364] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [INFO] [1798035578.378060731] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035579.378388475] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035580.427933714] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035580.518340804] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035581.427832937] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035582.477877319] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035583.478116327] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035584.527809262] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035585.528459893] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035586.319289766] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035586.527797598] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035587.577830954] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035588.577841436] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035589.628060614] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035590.627904296] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035591.677820578] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035592.118630603] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035592.677972244] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035593.727941683] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035594.727834643] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035595.727828042] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035596.777903611] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035599.370424030] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035599.760543372] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035600.420163253] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035601.420295169] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035602.470376325] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035603.470306635] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035604.520106776] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035605.520146478] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035605.560468331] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035606.570367078] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035607.570362478] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035607.820148074] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035607.820334568] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1798035607.837795396] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035607.840327061] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[controller_server-4] [INFO] [1798035607.843745789] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [WARN] [1798035607.964979775] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 22.7273 Hz.
+[controller_server-4] [INFO] [1798035608.615503732] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035609.615465733] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035610.665187686] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035611.361647408] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035611.715866230] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035612.715367865] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035613.715533606] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035614.765357899] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035615.765504969] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035616.815441098] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035617.160471406] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035617.815374806] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035618.815197581] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035619.865237965] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035620.865595493] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035621.865243729] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035622.915272305] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035622.963214792] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035623.915641617] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035624.965229239] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035625.965248395] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035627.015225075] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035628.015629417] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035628.760481159] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035629.065327235] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035630.065299374] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035631.065450661] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035633.448930129] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035634.498899975] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035635.498960469] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035636.397482034] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035636.548958034] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035637.549175665] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035638.449409711] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035638.449683656] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-8] [INFO] [1798035638.466300648] [behavior_server]: Running spin
+[behavior_server-8] [INFO] [1798035638.467230920] [behavior_server]: Turning 1.57 for spin behavior.
+[controller_server-4] [WARN] [1798035642.194288714] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035647.994306871] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035653.794295586] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035659.595321649] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035665.394746115] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[behavior_server-8] [WARN] [1798035669.006272839] [behavior_server]: Exceeded time allowance before reaching the Spin goal - Exiting Spin
+[behavior_server-8] [WARN] [1798035669.006640549] [behavior_server]: spin failed
+[behavior_server-8] [WARN] [1798035669.006673041] [behavior_server]: [spin] [ActionServer] Aborting handle.
+[behavior_server-8] [INFO] [1798035669.023389643] [behavior_server]: Running wait
+[controller_server-4] [WARN] [1798035673.839144392] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035680.634856476] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[behavior_server-8] [INFO] [1798035685.526949101] [behavior_server]: wait completed successfully
+[controller_server-4] [INFO] [1798035685.669152301] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [INFO] [1798035686.719649945] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035687.233822901] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035687.723658475] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035688.769836859] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035689.770083925] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035690.822005775] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035691.870468150] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035692.869801958] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035693.833412684] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035693.919728338] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035694.921638324] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035695.969984952] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035696.969778199] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035697.971046226] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035699.019641157] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035701.645005353] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035701.858653177] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035702.645047479] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035703.695061573] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035704.695029080] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035705.745491766] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035706.745588950] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035707.745154737] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035708.058683159] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035708.795042754] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035709.795104705] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035710.845049071] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035711.845049325] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035712.845053489] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035713.894950253] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035714.058769314] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035714.896778854] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035715.895137986] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035716.944983056] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035717.995233389] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035718.047516528] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035718.049328109] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1798035718.067171218] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [INFO] [1798035718.127880862] [local_costmap.local_costmap]: SpeedFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[controller_server-4] [INFO] [1798035718.175144861] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [WARN] [1798035718.266420618] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 31.2500 Hz.
+[controller_server-4] [INFO] [1798035719.016738311] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035720.016807468] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035720.058886067] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035721.066688754] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035722.066804965] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035723.116661049] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035724.117538134] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035725.166895930] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035726.058507303] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035726.166785033] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035727.166648885] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035728.216867469] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035729.266993527] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035730.266923490] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035731.267220225] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035731.862440158] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035732.316701913] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035733.316844929] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035735.711020948] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035736.710914360] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035737.761276854] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035738.760772124] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035739.810933457] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035739.905837911] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035740.810891688] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035741.860935809] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035742.910814235] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035743.911783020] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035744.960921119] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035745.962175608] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1798035746.503016919] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [INFO] [1798035747.010756454] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035748.010773469] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035749.010759729] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1798035750.060821942] [controller_server]: Passing new path to controller.
+[controller_server-4] [ERROR] [1798035750.210918359] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1798035750.211113217] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[bt_navigator-9] [WARN] [1798035750.234632700] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-9] [ERROR] [1798035750.238506645] [bt_navigator]: Goal failed
+[controller_server-4] [WARN] [1798035752.302804014] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035758.103343502] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035763.907237427] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035771.516718727] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035777.316073019] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received
+[controller_server-4] [WARN] [1798035783.117084817] [local_costmap.local_costmap]: SpeedFilter: Filter mask was not received

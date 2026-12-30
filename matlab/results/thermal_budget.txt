@@ -1,0 +1,23 @@
+--- Box ---
+Inside 40 x 30 x 25 cm (30 L), PIR foam 40 mm, mean area 0.761 m^2, UA = 0.419 W/K
+Heat capacity C = 11372 J/K (gel 2.0 kg, contents 1.0 kg); time constant C/UA = 7.5 h
+Mass of the equipped box: 5.21 kg (shell 2.0, foam 1.21, gel 2.0)
+
+--- Test 1: T_ext = 30 degC, 6 openings, 45 min ---
+Final temperature 6.02 degC (limit 8); margin 1.98 K
+Heat gained: walls 28.8 kJ, openings 5.5 kJ (16 %)
+Mean heat flow through the walls: 10.66 W
+
+--- Test 2: temperature after 45 min [degC] ---
+  e [mm] \ T_ext       25      30      35      40
+      20            6.89    7.77    8.65    9.53
+      30            5.94    6.61    7.28    7.95
+      40            5.46    6.02    6.58    7.14
+      60            4.98    5.42    5.87    6.32
+Smallest gel mass (e = 40 mm, 30 degC): 0.86 kg
+
+--- Test 3: autonomy ---
+8 degC reached after 81 min at 30 degC (one opening every 9.6 min)
+
+--- Check ---
+Largest difference between simulation and exact solution: 2.9e-12 K

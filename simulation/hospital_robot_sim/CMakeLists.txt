@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(hospital_robot_sim)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY config launch maps meshes urdf worlds DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS scripts/mission.py scripts/person_guard.py DESTINATION lib/${PROJECT_NAME})
+ament_package()

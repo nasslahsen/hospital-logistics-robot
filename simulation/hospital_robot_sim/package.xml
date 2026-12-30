@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>hospital_robot_sim</name>
+  <version>1.0.0</version>
+  <description>ROS 2 and Gazebo simulation of the hospital logistics robot on the floor plan of the HGR Al Idrissi (Kenitra)</description>
+  <maintainer email="201652048+nasslahsen@users.noreply.github.com">Oumayma Nasslahsen</maintainer>
+  <license>TODO: not chosen yet</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <exec_depend>nav2_bringup</exec_depend>
+  <exec_depend>nav2_simple_commander</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

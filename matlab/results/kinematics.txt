@@ -1,0 +1,11 @@
+det_J_dir = -1.125000e-02
+err_identity = 0.000e+00
+case Corridor, straight      v=1.00 w=0.00 wd=13.333 wg=13.333 rad/s
+case Care area, straight      v=0.30 w=0.00 wd=4.000 wg=4.000 rad/s
+case Turn on the spot         v=0.00 w=0.50 wd=1.667 wg=-1.667 rad/s
+case Turn R = 2 m, corridor    v=1.00 w=0.50 wd=15.000 wg=11.667 rad/s
+w_roue_couloir = 13.3333 rad/s (127.32 tr/min)
+test wd=12 wg=10 rad/s ; v = 0.8250 m/s ; w = 0.3000 rad/s ; R = 2.7500 m
+err_circle_max_exact = 1.199e-14 m
+err_circle_max_euler = 4.126e-03 m
+v_lat_max = 4.982e-14 m/s

@@ -1,0 +1,4 @@
+essai,distance_visee_m,but_atteint,reussi,ecart_min_m,contact,a_max,distance_reelle_m,vitesse_entree,remarque,temps_arret_s,distance_arret_m,deplacement_m,rotation_deg,reprise_s
+1,1.5,True,False,-0.309,True,1.8938,1.7575,0.4,pas d arret tant que la personne est la,,,,,
+2,1.0,True,False,0.0653,False,1.8926,0.651,0.4,pas d arret tant que la personne est la,,,,,
+3,0.6,True,False,0.0297,False,2.0003,0.123,0.4,,0.352,0.1251,0.0005,105.1062,0.6
